@@ -1,0 +1,2393 @@
+{
+ "defaults": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "423127822d9d2225",
+   "171039984c72248f",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "pockets4": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "ca26afd8a889666a",
+   "2a324873289387af",
+   "35b6daa36a32506b",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "32baceff0b997fce",
+   "2ce4406033387e6c",
+   "c3574eed3faa6ce2"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "db76b0d8a4595bc3",
+   "da84e1af25e6174b",
+   "423127822d9d2225",
+   "cb2af5249e5bf3b2",
+   "0abc85eb1af33f7f",
+   "636044e384f65bc7",
+   "aece7d3f74c3ed22",
+   "51844740572f9d4c"
+  ]
+ },
+ "layers5": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "bec390bf496aa0c5",
+   "1446d193da25e355",
+   "cff3247e8d1e5450",
+   "7ebefc516807b3b0",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "steep": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "8e2c509b3b57ec61",
+   "de1662ebfdccbc74",
+   "0419b1e90ea89a62",
+   "8966d22945c455c9",
+   "6f43e9dcadc0945c",
+   "8da4f67f4e1f0600",
+   "c4a0051d2c18c115"
+  ],
+  "links": [
+   "9b59976cfc5b6134",
+   "438713d17f5af36e"
+  ],
+  "lid": [
+   "f51571c44a403ece",
+   "093f5393218baf56",
+   "9c67e5bb5913090a",
+   "fc62762a413794a6"
+  ]
+ },
+ "oneLayer": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "2942145255de0a8e",
+   "bf99fa30eef1293e",
+   "e6f76cca6a4d33d3",
+   "61af3f3cba244475",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "clipLid": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "9def9af20a558ebe",
+   "97a6e379b1c75871",
+   "7bbb2ef5ad36b410",
+   "ae99b9bf3903bf26",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b",
+   "c505652f3e1d38b5",
+   "c34cdb10c9722f26"
+  ]
+ },
+ "clip5": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "6b6a3309e0659404",
+   "9a2b370bc7e6d687",
+   "02d4771a950e9669",
+   "0e40061d8a82787d",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b",
+   "7d1e8311958d90ba",
+   "6fda7c1f3342374f"
+  ]
+ },
+ "clip2": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "daa2f9565dac84ea",
+   "42891323d2f949ac",
+   "4ac4e0b9107972e5",
+   "2ce4406033387e6c",
+   "9b18ca7a6fa99dbd"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "7f0eeca52d231229",
+   "77a7b6bfa49886b6",
+   "673a55ca7f449e40",
+   "b0f42a402fe143ce",
+   "aece7d3f74c3ed22",
+   "3754748129bad7e8",
+   "874c52a82e9db6af",
+   "c42ea7980727f928"
+  ]
+ },
+ "noEdge": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0a0d9e4dfca7c222",
+   "de1662ebfdccbc74",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "423127822d9d2225",
+   "171039984c72248f",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "land": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "58f4233de8e113b5",
+   "2c3d1bebeb0d4139",
+   "18f0ed47a8234c38",
+   "c77ba4086f609fec",
+   "b50ea7f315a82699",
+   "79101b023dce0ef6",
+   "3febe11604e74460"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "77b57a873a278637",
+   "a4b02651d7f76fd7",
+   "49d7ab0c0539e32d",
+   "c9b9adafc6ec1196"
+  ]
+ },
+ "noBoth": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "423127822d9d2225",
+   "171039984c72248f",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "noLid": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ]
+ },
+ "noFlex": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "dd48cf85efa8b759",
+   "21f00d485c73bb68"
+  ]
+ },
+ "wideScoop": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "f68f9dd68b2177ba",
+   "54c6c534fcec22d6",
+   "3aaa06991cb6ca01",
+   "ae3234c344f0fadb",
+   "372cef619c121460",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "9a14bdeb44733604",
+   "63b1f2d2a1f45c72",
+   "9c76a619d339d8b8",
+   "07e1c9507c545b26",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "round0": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "52a2d4a3d103b660",
+   "6be411e0f507a8a0",
+   "785d2de506edceb0",
+   "ff50aed358ae0f91",
+   "e1587850c5d34d35",
+   "c09cdc13c8b3f733",
+   "132b967d4dc461d6"
+  ],
+  "links": [
+   "f33706f70f8cfd89",
+   "f7f4d99eccf47d84"
+  ],
+  "lid": [
+   "770149739687948b",
+   "0a2c367100d70618",
+   "62f573df9c4e7f99",
+   "a7a6c2f58196a07a",
+   "e6937c5d8cd93de7",
+   "9499f2685b6d8241",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "sharp": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "faced6ab026dc604",
+   "53d750e00b3d7eb4",
+   "60d6c3e5cc0c5fb4",
+   "9caa4683fcdd8347",
+   "33b0d51b67a16a36",
+   "582682275f085e05",
+   "eabf8b71e72da166"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "494711ed4a04bd6b",
+   "7ca5a135f1184218",
+   "1efa4299c7a56232",
+   "d40e2330c78b3a17",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "edgeCustom": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "c35607464a62a7ad",
+   "de1662ebfdccbc74",
+   "f72c8cd9ca919767",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "423127822d9d2225",
+   "171039984c72248f",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b"
+  ]
+ },
+ "pivotF": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 15.5 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "4708d2e0b9074946",
+   "a77133c7cfc83d5a"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "7e9b7a1f43b8bf70",
+   "bae767f3ea9acb73"
+  ]
+ },
+ "pivotB": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 15.5 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "6c76c6041ddb4756",
+   "c09d114c3da19abd"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "b8a40fc3765b8fa0",
+   "c6bb403fce69aa86"
+  ]
+ },
+ "n1": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "daa2f9565dac84ea",
+   "42891323d2f949ac",
+   "4ac4e0b9107972e5",
+   "2ce4406033387e6c",
+   "9b18ca7a6fa99dbd"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "1f3da2da13b4ed21",
+   "41f51c358241d5dd",
+   "423127822d9d2225",
+   "edab780fea9254ff",
+   "0abc85eb1af33f7f",
+   "a09584ea2ba341e1",
+   "aece7d3f74c3ed22",
+   "3754748129bad7e8"
+  ]
+ },
+ "n8": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "6031b9716f9e3dcd",
+   "119f0e32c75cd2b8",
+   "4d73b08db357f63c",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "32baceff0b997fce",
+   "d99358009c09e009",
+   "4c5a3cbeb8250408",
+   "e4ff861d8d117696",
+   "6ab4e5f2ebfa52d3",
+   "2ce4406033387e6c",
+   "8cbefc71d3fe6580"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "5b7adb082dad2a09",
+   "770e2d4d97078b16",
+   "83be9282f51492c0",
+   "8198d27ca9fbc4c8",
+   "0abc85eb1af33f7f",
+   "f4789eae6d3e207b",
+   "aece7d3f74c3ed22",
+   "48a5be364133f544"
+  ]
+ },
+ "thick": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "184d128b6f96c6a1",
+   "4930d32b47edf76f",
+   "991cdfa461613512",
+   "c20d4fac78ace2dd",
+   "f5c451680d10d62d",
+   "a5f429b872908d5c",
+   "c5983b1683def53f"
+  ],
+  "links": [
+   "cd81fbec9ccf45fa",
+   "a0eb56aab0c31e35"
+  ],
+  "lid": [
+   "0a678b10ec504fd2",
+   "c1b226cb6674e00d",
+   "57405d058b3cdcdb",
+   "805f0ec970711c06",
+   "3a083b3777564a32",
+   "a0ad905869939694",
+   "64d1cd0e228bfec4",
+   "d4ace32f101db11e"
+  ]
+ },
+ "thin": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 0.4). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 0.4). Raise the inside radius or the edge thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "0d106989fb126b15",
+   "03bb8e45f0535f46",
+   "17850a5d545d2972",
+   "5470cd6b23c3c19b",
+   "e6c9d9827ffaefa1",
+   "aa7ae40c23adaa92",
+   "1d14be76d4b4d81b"
+  ],
+  "links": [
+   "d47696acbf4f1590",
+   "c1fd32a7ae61a0a2"
+  ],
+  "lid": [
+   "6bda44a9c470c7e4",
+   "dfea4f98880d86f6",
+   "b43ef8791b5fafb8",
+   "cd3a78b802a36745",
+   "fcca6cbf1d7bc74f",
+   "ae040e336dca97ef",
+   "465fdb13802fec28",
+   "c454204e06051d55"
+  ]
+ },
+ "random0": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "1f5fdd61b56e24a9",
+   "2cee9fe9908dd751",
+   "57e067348d07191c",
+   "95317dbe0094f171",
+   "e04c5c2b077d746c",
+   "18605ce0a9a4857a",
+   "e77344db1677b9a8",
+   "55aaefba1dad1fcf",
+   "1ff514c2cb235b3a",
+   "10141f2e179445e7",
+   "32264228efd8a47d"
+  ],
+  "links": [
+   "6fd839210aa8815c",
+   "a1b2ea1c3e871621"
+  ]
+ },
+ "random1": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 20 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "cccb79455c735166",
+   "cd98c334392c5462",
+   "04e192ec652c6b80",
+   "3451a51fe682b785",
+   "aa3b4ceb9d39b54b",
+   "211cd8475f6b649c",
+   "d8de5c8e60f4ec2f"
+  ],
+  "links": [
+   "3d042cdb3bda1004",
+   "9fde0136c65320ba"
+  ],
+  "lid": [
+   "151d2aa277d12ffc",
+   "2d70c1365e8eb302",
+   "9f7a96c6335617c4",
+   "161de7c7c9aab35a"
+  ]
+ },
+ "random2": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 11.5 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 11.5 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "fbb87e880c2d60a9",
+   "a19869977d0cb0fd",
+   "07614652a16d5fb1",
+   "e0e6297c506ab02c",
+   "11f8a402a7631368",
+   "318cb9e2b2d5850c"
+  ],
+  "links": [
+   "bbbb49822dd538da",
+   "41f06b3cf18eaa6a"
+  ],
+  "lid": [
+   "0547940774770f5f",
+   "4c1f08e9ef692c95",
+   "f5c89ee15b60c5f3",
+   "2f10f4ed70901d46"
+  ]
+ },
+ "random3": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 20.5 mm. Move the pivot forward or reduce the step.",
+    "Back-bottom corner is only 1 mm thick (minimum 2.5). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 1 mm thick (minimum 2.5). Raise the inside radius or the edge thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness.",
+    "Edge plate thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "e4b08e764166a308",
+   "7ed1c6c73d85b1b3",
+   "4baca5ba980f0948",
+   "18759c906d2a03f1",
+   "8602c5e3fcd215fd",
+   "ab09d5d6db3d1f78",
+   "80f70eb2a960cd22"
+  ],
+  "links": [
+   "495d3acc16a21156",
+   "d9c4130aa1284532"
+  ],
+  "lid": [
+   "cf74e6eaf32ea126",
+   "d736c3807a883b50",
+   "06ce971818d251c1",
+   "1e6e40bb2d274d17"
+  ]
+ },
+ "random4": {
+  "check": {
+   "hard": [
+    "Neighbouring links collide (7.5 mm apart, need 14.8). Increase the step or make the links narrower."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "f4ac2a314136ae90",
+   "970f6488ea095388",
+   "6bd4b98ed88d7652",
+   "d32ccb9f4dc6dcec",
+   "661d42426fe30cf9",
+   "9450dbcdd34f2bad",
+   "8727d859382414dd"
+  ],
+  "links": [
+   "b4b68c061dc4ecdd",
+   "9c69877927fd9f10"
+  ],
+  "lid": [
+   "fc6d4a80599df260",
+   "e86db42fd536545c",
+   "563749e9256e8390",
+   "14b492fc03c25a0e",
+   "e32b7d4cfe9dea42",
+   "4947e19c4e211d6e"
+  ]
+ },
+ "random5": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 7.5 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "4f10c4c8d75f7fbd",
+   "48f667d82cd55934",
+   "d6361a2417cdbeb1",
+   "8ef3ab6dc21aa874",
+   "aa46dd24788633d4",
+   "4f97585e0c027825",
+   "f4248a2d54518169"
+  ],
+  "links": [
+   "6fa69c413ca35b0c",
+   "d6b34696ab843374"
+  ],
+  "lid": [
+   "a1915670dc859f2b",
+   "87825ba91c657c92",
+   "1840034c403e5333",
+   "62b2324277e70576"
+  ]
+ },
+ "random6": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 55.5 mm. Move the pivot forward or reduce the step.",
+    "Back-top corner is only 0.5 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "d17602d4acedc661",
+   "e8030742834a911f",
+   "a6c64b575d156887",
+   "6af77d8e1769e49e",
+   "fc8ee80ec73cee2b",
+   "cc52e6c768dc2e96"
+  ],
+  "links": [
+   "77ef63b1b9ef4169",
+   "718b101368171f4e"
+  ],
+  "lid": [
+   "9f6656867725ab38",
+   "3a29e975f5dd676e",
+   "17e8736a3d9cafa7",
+   "7abccda6ea18a1c7",
+   "d38c76fa81a92ffa",
+   "010fc3f2cc3d2d7e"
+  ]
+ },
+ "random7": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 17.5 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "64fcc5f77f9c31cf",
+   "d68e3e841c320c19",
+   "6265e8ee622d2e7c",
+   "b6ea562d83e358a8",
+   "ba956ebbc688243f",
+   "035e868e74768de2",
+   "728ffabdfc2b7d8c",
+   "f318386cfa55d533",
+   "d5e8d01a6ddc017d"
+  ],
+  "links": [
+   "f80e5cec5b89167f",
+   "951c2234a9fc4fe3"
+  ],
+  "lid": [
+   "578fd8f4e70b79ee",
+   "8d26848327158273",
+   "df4af1c4a63e8937",
+   "1aa3ad90c1d61b2d",
+   "52672013df59958d",
+   "5882f1478ad79d63"
+  ]
+ },
+ "random8": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "cf99d576bc039197",
+   "dae71c68f831d2a1",
+   "ee60de425842d0aa",
+   "561b00d0b2c5d708",
+   "09e0a8ae87d79500",
+   "b94d2a2534ec2be9"
+  ],
+  "links": [
+   "fd28bff9538fe3d3",
+   "5715050af67cbd7b"
+  ]
+ },
+ "random9": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "27633bd9981935e6",
+   "3e46acb66a024c94",
+   "2ebf9360a6ee222b",
+   "720b480f8ee3edfd",
+   "2300ee0a96bcfc19",
+   "1e411eae42cf10e0"
+  ],
+  "links": [
+   "4f9d4aabdd7fd693",
+   "4ac9758ddd38b646"
+  ]
+ },
+ "random10": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 28.8 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 2 mm thick (minimum 2.1). Raise the inside radius or the wall thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "fdce47c06b3d5232",
+   "84655873572d77a7",
+   "ac6fcd12d64f4144",
+   "94000301604e02d1",
+   "cc8e8b2814485a91",
+   "8c8efb24bb3384f6",
+   "009cd68963a7d6e0",
+   "6fc664362815d6f3",
+   "880980841f6fb1ac"
+  ],
+  "links": [
+   "c9a33362ec2f706e",
+   "f09bd15b2811529c"
+  ],
+  "lid": [
+   "520d69127aff73b5",
+   "791b32b28aab76fd",
+   "c854929ed33beb1b",
+   "127f1128d6b4ff0f",
+   "2a9e9b788efc502a",
+   "7f812fe16ff57f62",
+   "3761a25dff7f2919",
+   "dcf901c4fa4e9cfb"
+  ]
+ },
+ "random11": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.4 mm thick (minimum 2.1). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 1.4 mm thick (minimum 2.1). Raise the inside radius or the edge thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness.",
+    "Edge plate thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "73e7604bf17bae8a",
+   "cae3c4dc96b4f02b",
+   "31594f17f3cc09db",
+   "4861c2d8278e2368",
+   "e31dd2da436d1501",
+   "d8afe9fdf40d6010",
+   "5017660d95adde85"
+  ],
+  "links": [
+   "20151e70a0dfacc5",
+   "1f51c0c3e2e790ad"
+  ],
+  "lid": [
+   "a6a4ebb76476f1ca",
+   "7fc1f6d1933abee4",
+   "c09b53a5cde96833",
+   "1882dfbae16f4704"
+  ]
+ },
+ "random12": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "309a1abc19bbb6cb",
+   "815d4480570de29d",
+   "5e412ca797f1f72f",
+   "c277c25241040b19",
+   "c2020fb01530c5d6",
+   "699d496a95e9f77d",
+   "1f64c88fa8b8d6c2"
+  ],
+  "links": [
+   "2660d16cf142e7bc",
+   "e322377b4a0701c7"
+  ],
+  "lid": [
+   "b093cc8f2f00f38e",
+   "1572fadae682d03a",
+   "a021bed423b662c5",
+   "136d4f6d3739932e",
+   "bf7de2fce4aa1290",
+   "ae9cffd8f574f49e",
+   "34bc176633dd03d5",
+   "4b2e5fc2a640090f"
+  ]
+ },
+ "random13": {
+  "check": {
+   "hard": [
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "ab01f3f2d4b482a4",
+   "7b10abc2c4801b38",
+   "69d4e2170ff2d23a",
+   "194fdb93001491e4",
+   "cbcf37b6c9008f80",
+   "7e06f3e975751253"
+  ],
+  "links": [
+   "a34a067747726cd7",
+   "b4ae21db58ef4f82"
+  ],
+  "lid": [
+   "10f4c2e23d0f8702",
+   "40783e7f3504a987",
+   "8c4368d875d3c50e",
+   "66cd6cee65b4109c"
+  ]
+ },
+ "random14": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.7 mm thick (minimum 1.8). Raise the inside radius or the wall thickness.",
+    "Floor thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "920cd98dc206e911",
+   "19b6247841811a09",
+   "fecaa09281ae5afa",
+   "f36055897aba76b4",
+   "ab516d8e0b137c3a",
+   "cb57f0ebcc114289",
+   "c4d0d06df12e47f4",
+   "d2e68e8e74539537"
+  ],
+  "links": [
+   "9d14ed0f01c44899",
+   "d8fc3c29ded49bec"
+  ],
+  "lid": [
+   "9314fde3f9c3ef99",
+   "61d59d26c0a4f1da",
+   "1027a60811950b13",
+   "f67e43de7a5a9d29"
+  ]
+ },
+ "random15": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "02216f0171f34d7c",
+   "5e16a2eb6f6f5297",
+   "dda81356a5f54c33",
+   "07cae2741d241d57",
+   "94d4865e9eadc71d",
+   "237c183ac8aa9ff0",
+   "14eca9fb7d755a9d"
+  ],
+  "links": [
+   "a41361e43ce28ad6",
+   "bdcdd1f212d027f3"
+  ],
+  "lid": [
+   "0b7cdd8ee3c2823d",
+   "44fa36c1a97d7025",
+   "9315e5f740e875a0",
+   "cecdab37043e27fe",
+   "ff41cc25ad929214",
+   "b8cadfd54223891f",
+   "ed23114e5220adaa",
+   "47da792b3365e9f4",
+   "5f96e28736791829",
+   "90347459e8a358af"
+  ]
+ },
+ "random16": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 20.1 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 2 mm thick (minimum 2.1). Raise the inside radius or the wall thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "f01000adb3652557",
+   "884710e06d076307",
+   "260b600c89325a1e",
+   "ab2b0addd9dd1292",
+   "3337794b6c4a99d9",
+   "dc682642e0ef3402"
+  ],
+  "links": [
+   "859ef69b6fa4214b",
+   "66bcb4e6955ee2e3"
+  ]
+ },
+ "random17": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 34.3 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "a4a2c698928c5ff9",
+   "1f9b9a14680c84ca",
+   "1cff05384692344b",
+   "741728f412014119",
+   "a6e27837f7080a36",
+   "f5833a35d1f70b11",
+   "c0a307505122a251",
+   "fa1dbc47e1bebf94",
+   "7d7df4a871f5b825"
+  ],
+  "links": [
+   "579f9e6f53c3286a",
+   "48d9bd1244283e4a"
+  ],
+  "lid": [
+   "9fb36688e6b041c9",
+   "ef4e4db625dbf2fa",
+   "ae4463c319d170ef",
+   "4ef2911194516b3a"
+  ]
+ },
+ "random18": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 25 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 25 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "a2e3992faed83b72",
+   "de1662ebfdccbc74",
+   "cf2ff75612681bce",
+   "0975e8e7201e61bf",
+   "5be136331d88bdbf",
+   "5386c4b294292fef",
+   "dc4521262c7cdd60"
+  ],
+  "links": [
+   "ddf06f88c73c5ebd",
+   "ca9c3ac6ef73852e"
+  ],
+  "lid": [
+   "b7f7bf26bb2f7ad1",
+   "a95cdeccd84011a6",
+   "93056213a1923854",
+   "0b9a01fe4d54c892"
+  ]
+ },
+ "random19": {
+  "check": {
+   "hard": [
+    "The top edge reaches into the front corner rounding."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "8813253c4177e883",
+   "cd73fc8c4a84ab96",
+   "40c2b7163a9e0bd2",
+   "cc8c539122a1cc36",
+   "4e69b026c93d5bc8",
+   "8fb46a20513d8cae",
+   "b509209eb3cca84e"
+  ],
+  "links": [
+   "e9751cf09edbfe07",
+   "a07bc4b85d6b917a"
+  ]
+ },
+ "random20": {
+  "check": {
+   "hard": [
+    "Divider thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "03afc8f512d247c3",
+   "59272b4f5dc3a968",
+   "fc990da796f1ca52",
+   "253f1fa1a1e1e24e",
+   "e669cac2c4d9eb08",
+   "126979da69e21af7",
+   "a072c318b8aa07bb",
+   "28bd973e66ac6185",
+   "3e46062dcbcd0d59"
+  ],
+  "links": [
+   "7092af5243a85c74",
+   "bf9a84b9e50b4bca"
+  ],
+  "lid": [
+   "e3ed531bd62919b4",
+   "1fddff873bcf5ea0",
+   "8fdea7e473a1aead",
+   "9f5498e853b0382e",
+   "8e70e6bf14de7798",
+   "b94caae93917e22b",
+   "cb63b160b104c704",
+   "9a48bde9d039bfd9"
+  ]
+ },
+ "random21": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.2 mm thick (minimum 1.6). Raise the inside radius or the wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "d50e16184ed1c61d",
+   "2a929217bb3d4a2e",
+   "cc01e92255297b35",
+   "5f21f67e204b3289",
+   "a4c409f821b19891",
+   "57bf03f547526ded",
+   "e9473227fd59a9b3",
+   "0caf66ac01361065",
+   "391690cb81a69a80"
+  ],
+  "links": [
+   "402f26b341a93afc",
+   "185780c61db3ae4d"
+  ],
+  "lid": [
+   "5b0d4e9ac8546898",
+   "c08e9c362a46c27e",
+   "a147fd52a3521d77",
+   "3d83aee78bb27b1b",
+   "94847b1e72b15a5e",
+   "e9702bc12da966d3",
+   "2ebca797942edb4f",
+   "a658efd0f1835fbc"
+  ]
+ },
+ "random22": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 81.8 mm. Move the pivot forward or reduce the step.",
+    "The top edge reaches into the front corner rounding.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "c2a1c8147f7274ca",
+   "adc6cc4e5c26df0c",
+   "57da2df3ad18886f",
+   "6b0a58d2072eee06",
+   "427cd50133541575",
+   "d3f8266199f1fe7d",
+   "79b64a1e6b13aebf"
+  ],
+  "links": [
+   "f69ebb452e05674c",
+   "241bbd0357a302a7"
+  ],
+  "lid": [
+   "91d88c5e62520ce8",
+   "7c39ec3f5e5b9d8d",
+   "f6262a9cbdbc5494",
+   "53928a628c5ae57e",
+   "bfed1567b5b21640",
+   "2c3d5730dd7a32d2"
+  ]
+ },
+ "random23": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "63b2e2359ba8337a",
+   "4b048e35e0af2c5e",
+   "a6633653b63fde98",
+   "04036e281a20d21a",
+   "27ba5d88d7eb3a83",
+   "07eb0caee1ad7ff1"
+  ],
+  "links": [
+   "03f2a5d3b7acea7b",
+   "9ca54cbc192d1997"
+  ]
+ },
+ "random24": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 75 mm. Move the pivot forward or reduce the step.",
+    "The top edge reaches into the front corner rounding.",
+    "Back-bottom corner is only 0.4 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0.4 mm thick (minimum 0.8). Raise the inside radius or the edge thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "ef53ece59343d8af",
+   "125a81480c886b13",
+   "2d790f25c0b1d447",
+   "14831474fa09d979",
+   "2e99167f15f2afc8"
+  ],
+  "links": [
+   "16fc6548c08dacfa",
+   "8ea8cd0ea042fbe2"
+  ],
+  "lid": [
+   "6d57821484a6ae9e",
+   "4ff3a47a7ba65b79",
+   "9aa9e3a20cb342be",
+   "41afd235917615ff",
+   "6c22c80b13c41da3",
+   "0203258577680934"
+  ]
+ },
+ "random25": {
+  "check": {
+   "hard": [
+    "The top edge reaches into the front corner rounding."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "7c28fc447ada5c00",
+   "2bc8491f882e0c12",
+   "44aab538028020c9",
+   "b8d5a15dc2963749",
+   "b4d123a1df19c1db"
+  ],
+  "links": [
+   "bd0868f270601724",
+   "86fb8aea163df096"
+  ],
+  "lid": [
+   "a80cfcfb36cfdb3e",
+   "ece1609aec1d343f",
+   "2bbf1b117c548b44",
+   "d1638328f957e6de"
+  ]
+ },
+ "random26": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 59.2 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "9f9bef1c1d28f166",
+   "1535e8b58e8bf4fd",
+   "0abe4e88d2b1bec6",
+   "2cdcac3d0ae37bdc",
+   "081b0d751024dd3c",
+   "7379a97724a34e57",
+   "996014ca77902f0d"
+  ],
+  "links": [
+   "0561df1904107f84",
+   "909dee68440616ca"
+  ],
+  "lid": [
+   "7d9cb5133d190ded",
+   "d63c4ce95069799d",
+   "92b61b9a3a664c9f",
+   "e616c674d9f0d99f"
+  ]
+ },
+ "random27": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 42.5 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "7494c80fb5b0454b",
+   "fc619d202e85edf5",
+   "08a717f64a0c6671",
+   "e49b3b8254ada62b",
+   "42df7041da67ed22",
+   "d1d1d1dfd2f990c0",
+   "70b46ea618511685"
+  ],
+  "links": [
+   "9970f08a4d8b8026",
+   "6c1d0ed366012f25"
+  ],
+  "lid": [
+   "910bdfee8f76db48",
+   "58ac0cf1bfbf18f7",
+   "77282116836780ee",
+   "bb17f9961e6ce4d0"
+  ]
+ },
+ "random28": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.2 mm thick (minimum 2.6). Raise the inside radius or the wall thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness.",
+    "Link thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "3417a5d812b54342",
+   "dd817234bf9d58a5",
+   "359b13ef4d4de0e1",
+   "297657339c0cd4d3",
+   "d0ce9b41ac502217",
+   "2869dc52d39dd24a"
+  ],
+  "links": [
+   "21e393576929850e",
+   "870da5e663cb91e6"
+  ],
+  "lid": [
+   "cc6c8142d745c9d3",
+   "6cf169e0a2515cc1",
+   "94342795be9ed4df",
+   "6bb86ec63ab1b630",
+   "5f0c23b9ea449514",
+   "0c77ea73c3a0093c",
+   "cc139e8c19e6403d",
+   "d299580d7d89ba4a"
+  ]
+ },
+ "random29": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 1.6). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0.6 mm thick (minimum 1.6). Raise the inside radius or the edge thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "3d8488f254c7f9bc",
+   "bab608c82d7045bb",
+   "336dbc59a866caa8",
+   "73a2124bf5b104f8",
+   "b3612574d032ff8d",
+   "4b09855ada6ceb9d",
+   "580e716756c335d7"
+  ],
+  "links": [
+   "4006a3aeb75614e3",
+   "bcda2e2f4dd6eee8"
+  ],
+  "lid": [
+   "4136523ae6fd5936",
+   "f2a969f17acf3b42",
+   "c07c6f6d4eae987a",
+   "e7db91e7a379b2ef",
+   "533118162f135f32",
+   "8864cab0894d286c",
+   "ca5d8428c430fbd5",
+   "8f6bc6c15a2c6feb"
+  ]
+ },
+ "random30": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 67 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "06df720036ed6d35",
+   "5634bffb6e4feffd",
+   "edfbf4701a0f827d",
+   "a67b0253f18f6baf",
+   "1cc0b32240828767",
+   "c35241d49a225640",
+   "f598c72d27ee171f"
+  ],
+  "links": [
+   "9ac35d5c0520a33c",
+   "662e3856775abc20"
+  ],
+  "lid": [
+   "390fe9f3aaba3392",
+   "b6d5aee376679ff0",
+   "c499cd6c76aacf49",
+   "495bc5e779ce89f9"
+  ]
+ },
+ "random31": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 1.3 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 1.3 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "d95c9d72f82f13ca",
+   "80db317b6171e612",
+   "ff40e9452f8acb81",
+   "70192f0799498133",
+   "02a3f13d4b6c89c5",
+   "632dc9aa6e5b3455"
+  ],
+  "links": [
+   "054329d437cc3135",
+   "281775de12f39048"
+  ],
+  "lid": [
+   "a8e4b8773a81487e",
+   "2825c8988a24f2ce",
+   "1527a9b346c20c4b",
+   "db9ff7a9c3a33eb4"
+  ]
+ },
+ "random32": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the edge thickness.",
+    "A pivot hole (for adding layers later) runs off the end plate. Move the pivot or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "0bbf0fe67c9af920",
+   "9d194bf3682620c7",
+   "e71ceeaab11afd32",
+   "5740679d48e1f55f",
+   "34b7b7e21190da58",
+   "35225ff93bce5c1e",
+   "bc887132be696097",
+   "8f67db33541c5f88",
+   "77e71a181773e89c",
+   "0e62cf45760261c7",
+   "89db1614f15a6d97",
+   "c9b08f2e3846b021"
+  ],
+  "links": [
+   "ceddf4335b2de0e9",
+   "9457e3044fb47d97"
+  ],
+  "lid": [
+   "d7119bcb75d3bf9f",
+   "c9deef8bf7f62d49",
+   "ba8cb3159908c8cc",
+   "562a7326e10c0b5d"
+  ]
+ },
+ "random33": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 44.1 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "74166df09da0dcf7",
+   "f2cf38cc3e67a572",
+   "7635b3e39dfd7981",
+   "87c7667066e58484",
+   "54a79a97958c935d",
+   "a9f74d90d006f610",
+   "b334e8d04140ede0"
+  ],
+  "links": [
+   "55c958e0fb788ceb",
+   "a28baa9f436e22dc"
+  ],
+  "lid": [
+   "236d7cd7aee24826",
+   "137fd114b512e393",
+   "e4359c1343a97661",
+   "4bcf4751901ecf9b"
+  ]
+ },
+ "random34": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 7.4 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 7.4 mm. Move the pivot back or reduce the step.",
+    "The top edge reaches into the front corner rounding.",
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0.1 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "b598324e65c546a5",
+   "013d793a87677e91",
+   "e4e969328b68585d",
+   "27a92a8964bf9d1b",
+   "e949a0202d078faf",
+   "77857e79fc42649b",
+   "f1e08a237a8c4ddd"
+  ],
+  "links": [
+   "143aadcaefa0e413",
+   "873b72e0a831ae7f"
+  ]
+ },
+ "random35": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 9 mm. Move the pivot back or reduce the step.",
+    "Back-top corner is only 0.4 mm thick (minimum 1). Raise the inside radius or the edge thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "58f1929ad8105728",
+   "90974e2abb47e2df",
+   "f0f09385ca22b01b",
+   "f270033836ab643f",
+   "ceeac225817bcc23",
+   "076731a952c3db67",
+   "9a4a02354b65ba23"
+  ],
+  "links": [
+   "b00301765ad5fd24",
+   "f4cd3afb9edeb27a"
+  ],
+  "lid": [
+   "3fb09bd7574780d1",
+   "5bed18057fc78e81",
+   "339df3ac52dcbea4",
+   "b70b6f5131a0bd83",
+   "fdd34e6e3729c553",
+   "ac6e9e4a5b94c165",
+   "20b1056e8f2fda17",
+   "2abafb6d253723eb",
+   "03b68d720e081e3d",
+   "428e02ae0cc94699"
+  ]
+ },
+ "random36": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 58.5 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 0.4 mm thick (minimum 0.8). Raise the inside radius or the wall thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "d76c237c7c728ce9",
+   "4a701f9986ee017f",
+   "6bff53282c201b2d",
+   "3f669c6d7ceab928",
+   "2f94774f18e92b9a",
+   "730033758b0a2dba",
+   "67b6f95b36a4190c"
+  ],
+  "links": [
+   "4868cf03ceec3aea",
+   "2945073ae6e50d9f"
+  ],
+  "lid": [
+   "8a8463b26ab3c95d",
+   "b43c15e0e48000f2",
+   "9ee75e7664ae4b50",
+   "cb6f15544a6fe7ca",
+   "3040d7e52957f763",
+   "8e58f4415593cc93"
+  ]
+ },
+ "random37": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 6.8 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 6.8 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 0 mm thick (minimum 2.6). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 2.6). Raise the inside radius or the edge thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Floor thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "586dbcd5dd7e28df",
+   "5864365b2df906e2",
+   "1660b1ff3841b4bc",
+   "c9231514bb55a447",
+   "8838cacffa90d428",
+   "1e4b60c8c67b3261",
+   "ea21dd4a82edbcc8",
+   "bdd67f990e0d7613"
+  ],
+  "links": [
+   "fcc35ff19a8b5070",
+   "5c9845f94af983fd"
+  ],
+  "lid": [
+   "6bb7e362f49040b3",
+   "a0c2e137a6d7b23a",
+   "2c2760dc5cf84437",
+   "d3bbb1564a2df207"
+  ]
+ },
+ "random38": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "64ecb0eb3a35d956",
+   "f7a2f1aba227c793",
+   "82fc3601ed540b4a",
+   "e643a1e757e95ba8",
+   "b527c5f39a2e4d24",
+   "0a88a237f1dbbbcb",
+   "4506676bd1333b5a"
+  ],
+  "links": [
+   "60fe383c1fb79c7b",
+   "43356e4d725a9424"
+  ],
+  "lid": [
+   "de1919de78877ce2",
+   "57b9937836f88d8c",
+   "0690e256665ffd6c",
+   "cb311cebaf73efe4",
+   "38d9a61bb8383204",
+   "b5f6dcfa4f10c9b4",
+   "435d2d5319558145",
+   "84a802d0f07d9455",
+   "1add89e3c22fe56f",
+   "d8c435e166b115c1"
+  ]
+ },
+ "random39": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 42.4 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "48b553ba4052ce6c",
+   "8ccbf8f090a2d89a",
+   "3609ed19c2b08a7b",
+   "5ed658b35e914e72",
+   "01df05680d4b902d",
+   "ed2b43b79f304274"
+  ],
+  "links": [
+   "252f5936f98b6c96",
+   "db4115a751ebd9a4"
+  ]
+ },
+ "random40": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 1.8 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "b320b85fd9ff45b7",
+   "763ff7186036f8be",
+   "0aae8195de1bda90",
+   "76355490f7c62eaa",
+   "fff204cc6e205f37",
+   "b40946875da761f3",
+   "628c59a7a1eb6e35"
+  ],
+  "links": [
+   "b3fbb85ed06309cd",
+   "4d85c47444c1bbdc"
+  ]
+ },
+ "random41": {
+  "check": {
+   "hard": [
+    "The top edge is shallower than the back corner radius.",
+    "Back-bottom corner is only 1.2 mm thick (minimum 1.2). Raise the inside radius or the wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "fa83e146f1551603",
+   "795d0b0c166d10d2",
+   "aff0396b81067c44",
+   "c77ba4086f609fec",
+   "b50ea7f315a82699",
+   "53058ab226fb59a5",
+   "3a8c6af6c1f034e0",
+   "d67676deb55a6f1e",
+   "70edaa6a78cbfc61",
+   "43cf007a5670e7a8"
+  ],
+  "links": [
+   "d594c2b5869edab9",
+   "f0bec814a95f6d9d"
+  ]
+ },
+ "random42": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 47 mm. Move the pivot forward or reduce the step.",
+    "Back-top corner is only 0.8 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "04182ec1bafaa3cf",
+   "7c4eb5f5eb18eb67",
+   "876c43aaf8063bb5",
+   "8f79dce5615ca7a9",
+   "abf487735731a947",
+   "438e2faf8a1bdb6a",
+   "6cae6da3bfbdaf3c",
+   "dbebd0df0a2fe4e6",
+   "02d8cce4af964085",
+   "6068c146e5588b8c",
+   "718e6d209d9cc544"
+  ],
+  "links": [
+   "9ef54491ddeafc6b",
+   "d3486aaec5dae738"
+  ]
+ },
+ "random43": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Floor thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "99412b76bd5374c8",
+   "8993ffdca81ddd9b",
+   "916f1fd210d92c2d",
+   "a53e17f020878ea0",
+   "299baceec2872a3f",
+   "b55534c05b99e838",
+   "8cd106ef73b3b863"
+  ],
+  "links": [
+   "b93fb25f86e0897f",
+   "e7523c9dbea2d305"
+  ],
+  "lid": [
+   "4d44a43442b5bd62",
+   "4706fca7bffd8773",
+   "53e66886ee9321b8",
+   "35820f70ee1ce9b2"
+  ]
+ },
+ "random44": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "f353c997e375a5a9",
+   "3b868664b979114a",
+   "5c9adcc777efaac7",
+   "280cac68f61df63f",
+   "40157dedcc77537e",
+   "bd54b823176f63b4",
+   "43aa75602f46e00c"
+  ],
+  "links": [
+   "242744196b7225b0",
+   "2978886ecc73fdba"
+  ],
+  "lid": [
+   "34aafbdc74c88644",
+   "1527a7bf52662e9d",
+   "830b9e5c8bbc7db2",
+   "803441dc27883151",
+   "f2967f0457c52939",
+   "782ee3205a3a010b",
+   "45b853b283bebb13",
+   "cf4ba335408a9ec6",
+   "e6141cc995a7c531",
+   "f439dc8961ae0a26",
+   "df7ec5c9e112eaa6",
+   "dc7e837dff4d8ff5"
+  ]
+ },
+ "random45": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 22.8 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "8230f16c79950199",
+   "24eb1e6523949828",
+   "a871d57c332451d9",
+   "d908680597c6d753",
+   "9b248ff8cfe4f741",
+   "8c5d166bde435bb3",
+   "3bd4cf4b3e9d07d7",
+   "8c04f6f26de57a33",
+   "a3aae218c1ab85e3",
+   "e3a854735abd902b"
+  ],
+  "links": [
+   "9192796db5a06e71",
+   "15c2da0a7cdb4356"
+  ],
+  "lid": [
+   "24f1242455f39fa0",
+   "19e4eb341eb9b6a5",
+   "1d8da44e5b50a3e2",
+   "8e2cccd8597d513d"
+  ]
+ },
+ "random46": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "632ee6f955432e07",
+   "28896b9f00d81412",
+   "0fcf01a6d6de8c9e",
+   "4319cc601399aa3c",
+   "7c528825643c9849",
+   "651041a5c3cc5d67",
+   "8240ab95b4780722"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "88fab8a4c23fc9e5",
+   "d383e452642e3a44",
+   "0825800b0715c05b",
+   "7c599fce8814549b",
+   "147a9d768b7b135e",
+   "408bc3c0c50862fc",
+   "5ba9a2d3c91b68b6",
+   "e853d14d4eb13b9d"
+  ]
+ },
+ "random47": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "e3299f658f3344c4",
+   "c04bd045e0edb63b",
+   "331566ae1df934f2",
+   "a6ab274a26ba53b3",
+   "67bac8b524daa448",
+   "fce58e11e1267ef4",
+   "c887b0caf97f5f53"
+  ],
+  "links": [
+   "250ba6dafe921cdd",
+   "0946536d5cf2daa2"
+  ],
+  "lid": [
+   "0d19bdac7bd713d1",
+   "42ef3dbc3e87040f",
+   "0bc48fbae74cb1db",
+   "487daaf34ab4f1e8",
+   "3db283c1f98cd356",
+   "60ccd01648a676a7",
+   "9d0c8c2bf862332f",
+   "aaf1914dbaa16f21"
+  ]
+ },
+ "random48": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.2 mm thick (minimum 1.2). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 1.2 mm thick (minimum 1.2). Raise the inside radius or the edge thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "ef0bda2b24e6ee7b",
+   "53f1c17754de5bab",
+   "f056195a955b5530",
+   "42bb65d472e90678",
+   "f4c5cf06ebb50a07",
+   "7cb5bf76aa5149db",
+   "d14c82f443c04cd8"
+  ],
+  "links": [
+   "6aa7ed040a908e7b",
+   "9b258b2f3f53dccc"
+  ],
+  "lid": [
+   "487ad338855180e1",
+   "17cd4ac4244862c2",
+   "0c12326e33fda236",
+   "52ac13b61220ea9b"
+  ]
+ },
+ "random49": {
+  "check": {
+   "hard": [
+    "The top edge reaches into the front corner rounding."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "f5872d67d6d96ee3",
+   "9c3ac7373013d4d4",
+   "f3f5709ef475d089",
+   "2c24f4a88529d14f",
+   "26f410f01c327275",
+   "56644b7bd38b1548",
+   "7d9b001761d8688d"
+  ],
+  "links": [
+   "c02cf86ec9de4b23",
+   "50cb8d08c72b28af"
+  ],
+  "lid": [
+   "7e075ca8cc747a95",
+   "43fee544a62433d5",
+   "faa991a90824f2d8",
+   "80d0c81678c506c2",
+   "11fd9f63518be961",
+   "be695284edb8fd66",
+   "cecf13ead40e014c",
+   "3503779945af69ba"
+  ]
+ },
+ "random50": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 15.3 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 15.3 mm. Move the pivot back or reduce the step.",
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the edge thickness."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "2e239947f4a8049b",
+   "ee4ce4a31c23ebaf",
+   "105ebfb806c9fc5e",
+   "c5ff55214d284cc4",
+   "5e6da3e16033145c",
+   "ec3d3e591cb4d141",
+   "994092f16be8f93d"
+  ],
+  "links": [
+   "2d124e104536796e",
+   "956ddc1c1bf92e2b"
+  ],
+  "lid": [
+   "9ba3c0b3eb751ee5",
+   "0522877b7a0208f7",
+   "8a70216ed1f77055",
+   "870b51e364f46515",
+   "fbdc0a2ee570df12",
+   "7843f4b98a204181"
+  ]
+ },
+ "random51": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 21 mm. Move the pivot forward or reduce the step.",
+    "Front link end overshoots the end plate by 21 mm. Move the pivot back or reduce the step.",
+    "The top edge reaches into the front corner rounding."
+   ],
+   "soft": [
+    "The step is longer than the tray depth, so layers will not overlap when open."
+   ]
+  },
+  "layer": [
+   "fc306fd6783e72c5",
+   "35efd64955ba95b3",
+   "2eeae6ff955a2208",
+   "a8d6e9ff5d77dd93",
+   "fc3cf9405b22ea3c",
+   "d8a8f96b32feda92",
+   "80b9777070f17907",
+   "a80d1e0ab8c1860b",
+   "ad72c3917959e070",
+   "ea3ae385412ec239",
+   "d6ef4df035b936c2"
+  ],
+  "links": [
+   "2beaee470db8935b",
+   "22f21c04c7e830d6"
+  ],
+  "lid": [
+   "a1d019292cc2816a",
+   "d535570a6fa9baed",
+   "02dde3cca23842d4",
+   "1ca0fd97ed445b4f"
+  ]
+ },
+ "random52": {
+  "check": {
+   "hard": [
+    "Back link end overshoots the end plate by 19.5 mm. Move the pivot forward or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "40ea182eed65508d",
+   "7f35acb34d106ec9",
+   "8fcd04f8b9d5abb1",
+   "b0ea87bbcdb99071",
+   "090a2521693028d8",
+   "1941099f70b102e1",
+   "5e643d55cc4f70f9"
+  ],
+  "links": [
+   "bd06e35f6d294945",
+   "f78c6340e46d7d1e"
+  ],
+  "lid": [
+   "cea820617e073923",
+   "2812aeff25bea3bf",
+   "3814b5f3695c6565",
+   "a02c8d835c12590f"
+  ]
+ },
+ "random53": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "815dc2a08e0ce044",
+   "b60fcdf9d0e82088",
+   "eba5f60392d34634",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "43961df949e15053",
+   "cec05929f80d3650"
+  ],
+  "lid": [
+   "80461b03d06873e8",
+   "2bd4821d35d01841",
+   "38de13af6602aaa2",
+   "ff991763e098e7e1"
+  ]
+ },
+ "random54": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "7d1567a7f26b986c",
+   "21daa84df623725a",
+   "850825d9a87cc5f7",
+   "6fadb4ad6741930f",
+   "91f7a4db6c552687",
+   "343ad4f5cae5cb9a",
+   "1099dc51bf1620fc",
+   "70c1a54f0197f285",
+   "ee50dbd3f2f89a2a",
+   "080ddac774c67ab7",
+   "ea4f8f8f18d54bd9"
+  ],
+  "links": [
+   "af06adcf7751657f",
+   "35e6469ae1f3b7d8"
+  ],
+  "lid": [
+   "8f0f5ebba8b10920",
+   "43a04b9f86c54be0",
+   "0c9706cafa918e68",
+   "3850d579da232c42",
+   "3148d682f9409cbd",
+   "f1d4b4fc34c54b74",
+   "80ed2f248a90c536",
+   "fbe28381d297cf4c"
+  ]
+ },
+ "random55": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "3330d1f35f0fabb5",
+   "3d343884cf5a3786",
+   "6d35ad9e16309a16",
+   "8eca9c28096198d9",
+   "da6479d531fe7182",
+   "295897fa641feb1e",
+   "ed847d8535505b4c"
+  ],
+  "links": [
+   "74f1efd3010ce957",
+   "b9dd819d86b863cb"
+  ],
+  "lid": [
+   "baca71b0e8b19b5b",
+   "a1ce5714460b72bf",
+   "1883903de55aebcd",
+   "a5fd1cc82c17b2b1"
+  ]
+ },
+ "random56": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 6.6 mm. Move the pivot back or reduce the step."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "8b0c637f9efb45db",
+   "394935bc1aac2a96",
+   "22f5a5ffa56dbafa",
+   "ce35eebaf680bffb",
+   "8b96ca0385863016",
+   "958cb342e951642f",
+   "c6fcba20a3f0efa2"
+  ],
+  "links": [
+   "dfc9c6b83b7496c8",
+   "a6c8a2ded0236cc7"
+  ],
+  "lid": [
+   "923572cab2608aea",
+   "b4f0873caa1088c9",
+   "8c99cdc59cbd5074",
+   "cea5b20370859d74"
+  ]
+ },
+ "random57": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 1.7 mm thick (minimum 2.4). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 1 mm thick (minimum 2.4). Raise the inside radius or the edge thickness.",
+    "Divider thickness is below the minimum wall thickness.",
+    "Back wall thickness is below the minimum wall thickness.",
+    "Edge plate thickness is below the minimum wall thickness.",
+    "Lid plate thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "d90a16a3af839bc1",
+   "2d82ddd704b69965",
+   "893ecfbaf316252b",
+   "ff3a6d1c5dcb1573",
+   "06c0b51deafaa0f7",
+   "5d9422a00a427514",
+   "9975b7d3d5efe37a"
+  ],
+  "links": [
+   "5dfbb831cf74080f",
+   "3dec325a943359cb"
+  ],
+  "lid": [
+   "e11aea6cd3d1d992",
+   "58c06bde3f8da7b1",
+   "ce1257430bcadfad",
+   "949e2ec948dd667d"
+  ]
+ },
+ "random58": {
+  "check": {
+   "hard": [
+    "Back-bottom corner is only 0 mm thick (minimum 0.8). Raise the inside radius or the wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "788f5434f06bfc66",
+   "67f505b77d200531",
+   "8a695153cc926125",
+   "0b00f1018bee6202",
+   "8ddec67a28f0d98a",
+   "024d2b25ed75780d",
+   "4f652988a348d722",
+   "27b5ba299487d181",
+   "bf10771fc95c0e09",
+   "223d4701837e3a27"
+  ],
+  "links": [
+   "41c4c97eda4293ae",
+   "8f827a4838c38e15"
+  ],
+  "lid": [
+   "a5c6ce8a59123cb2",
+   "096af2c472543afc",
+   "f4f4fc93ef8e3eb2",
+   "c8ff04ba6913a30b",
+   "1897d1e3464e0f5e",
+   "7132af12439e8f80",
+   "9459f46fd49db699",
+   "ae02e9a308ff4209"
+  ]
+ },
+ "random59": {
+  "check": {
+   "hard": [
+    "Front link end overshoots the end plate by 28.4 mm. Move the pivot back or reduce the step.",
+    "Link is too narrow around the pin hole (needs at least 1 mm each side).",
+    "Back-bottom corner is only 0.7 mm thick (minimum 1.3). Raise the inside radius or the wall thickness.",
+    "Back-top corner is only 0.7 mm thick (minimum 1.3). Raise the inside radius or the edge thickness.",
+    "Back wall thickness is below the minimum wall thickness."
+   ],
+   "soft": []
+  },
+  "layer": [
+   "63dc34e2a04158d7",
+   "0197637b470290eb",
+   "50f524ce67945cc6",
+   "2424dd5b64ab8350",
+   "5c23c04b43700738",
+   "827584812672ae8b",
+   "21fef429062011f5"
+  ],
+  "links": [
+   "93f1b1db2cb05146",
+   "09ba3f96b090521a"
+  ],
+  "lid": [
+   "bea06454c6feadbf",
+   "bcac78b57d73f7cc",
+   "a3bb121672308b20",
+   "4dfd55fc9a9a8ab9"
+  ]
+ }
+}

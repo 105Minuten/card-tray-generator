@@ -1,0 +1,13 @@
+{
+  "name": "card-tray-generator",
+  "private": true,
+  "license": "CC-BY-NC-4.0",
+  "description": "Only for the tests; the page itself needs no install or build step.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/check.mjs && node tests/snapshot.mjs"
+  },
+  "devDependencies": {
+    "three": "0.160.0"
+  }
+}

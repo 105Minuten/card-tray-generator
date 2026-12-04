@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Card Tray Generator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- three.js comes from the jsDelivr CDN; the import map lets the modules write `import 'three'` -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <h1>Card sort tray generator</h1>
+      <p>Folding stair tray with parallelogram links. Every layer prints as the same part.</p>
+      <button id="reset" type="button">Reset to defaults</button>
+      <button class="primary" id="exp" type="button">Export STL bundle (.zip)</button>
+    </header>
+
+    <main>
+      <!-- settings panel, filled in by js/ui/controls.js -->
+      <aside id="ctl" aria-label="Tray settings"></aside>
+
+      <section id="stage" aria-label="3D preview">
+        <div id="loading">Loading the 3D viewer…</div>
+        <div id="stats"><div id="sv"></div><div id="warn"></div></div>
+        <div id="msg" role="status"></div>
+        <div class="bars">
+          <div class="bar" id="lidbar">
+            <button type="button" id="playLid">Clip on lid</button>
+            <label for="lidr">Lid off</label>
+            <input type="range" id="lidr" min="0" max="1" step="0.005" value="0" aria-label="Lid closed amount" />
+            <label for="lidr">On</label>
+            <label class="chk" style="min-height: 40px"><input type="checkbox" id="lidVis" checked /> Show lid</label>
+          </div>
+          <div class="bar">
+            <button type="button" id="play">Play fold</button>
+            <label for="fold">Open</label>
+            <input type="range" id="fold" min="0" max="1" step="0.005" value="0" aria-label="Fold amount" />
+            <label for="fold">Folded</label>
+            <label class="chk" style="min-height: 40px"><input type="checkbox" id="stand" /> Stand on edges</label>
+            <button type="button" id="fit">Reset view</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="dlg" class="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT">
+      <div class="dlgbox">
+        <h2 id="dlgT">Reset all settings?</h2>
+        <p>Every setting goes back to the defaults. Your current settings will be lost unless you exported them.</p>
+        <div class="dlgbtn">
+          <button type="button" id="dlgNo">Cancel</button>
+          <button type="button" class="primary" id="dlgYes">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // if the viewer has not started after 15 s, the scripts most likely could not load
+      setTimeout(() => {
+        const loading = document.getElementById('loading');
+        if (loading && !window.__trayOK) {
+          loading.textContent =
+            location.protocol === 'file:'
+              ? 'The page has to be served over http (GitHub Pages, or a local server), not opened as a file.'
+              : 'The 3D library could not load. Check your connection and reload.';
+        }
+      }, 15000);
+    </script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
