@@ -1,0 +1,10 @@
+{
+  "name": "Dragon Shield sleeve boxes",
+  "description": "Holds Dragon Shield boxes of standard-size sleeves instead of loose cards: 3 layers of 3 pockets, 71 × 97.5 × 48 mm each, one box per pocket.",
+  "settings": {
+    "cardW": 70,
+    "cardL": 96.5,
+    "clr": 0.5,
+    "stack": 48
+  }
+}
