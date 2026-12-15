@@ -90,3 +90,5 @@ The folding stair tray idea comes from these printable models:
 ## Licence
 
 [Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), see [LICENSE](LICENSE). You may use, change and share the generator and the parts it exports, with credit, but not for commercial purposes (for example selling the printed trays or the files).
+
+Dragon Shield is a trademark of Arcane Tinmen ApS. The name is only used to say which boxes a preset fits; this project is not affiliated with or endorsed by Arcane Tinmen.
