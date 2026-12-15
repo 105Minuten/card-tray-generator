@@ -147,11 +147,7 @@
    "9def9af20a558ebe",
    "97a6e379b1c75871",
    "7bbb2ef5ad36b410",
-   "ae99b9bf3903bf26",
-   "aece7d3f74c3ed22",
-   "5c0d2f48a1a3da7b",
-   "c505652f3e1d38b5",
-   "c34cdb10c9722f26"
+   "ae99b9bf3903bf26"
   ]
  },
  "clip5": {
@@ -176,11 +172,7 @@
    "6b6a3309e0659404",
    "9a2b370bc7e6d687",
    "02d4771a950e9669",
-   "0e40061d8a82787d",
-   "aece7d3f74c3ed22",
-   "5c0d2f48a1a3da7b",
-   "7d1e8311958d90ba",
-   "6fda7c1f3342374f"
+   "0e40061d8a82787d"
   ]
  },
  "clip2": {
@@ -203,11 +195,7 @@
    "7f0eeca52d231229",
    "77a7b6bfa49886b6",
    "673a55ca7f449e40",
-   "b0f42a402fe143ce",
-   "aece7d3f74c3ed22",
-   "3754748129bad7e8",
-   "874c52a82e9db6af",
-   "c42ea7980727f928"
+   "b0f42a402fe143ce"
   ]
  },
  "noEdge": {
@@ -330,6 +318,35 @@
    "0177ebcd738d82ff",
    "aece7d3f74c3ed22",
    "5c0d2f48a1a3da7b"
+  ]
+ },
+ "clipNubs": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "9def9af20a558ebe",
+   "97a6e379b1c75871",
+   "7bbb2ef5ad36b410",
+   "ae99b9bf3903bf26",
+   "aece7d3f74c3ed22",
+   "5c0d2f48a1a3da7b",
+   "c505652f3e1d38b5",
+   "c34cdb10c9722f26"
   ]
  },
  "wideScoop": {
@@ -785,9 +802,7 @@
    "9f6656867725ab38",
    "3a29e975f5dd676e",
    "17e8736a3d9cafa7",
-   "7abccda6ea18a1c7",
-   "d38c76fa81a92ffa",
-   "010fc3f2cc3d2d7e"
+   "7abccda6ea18a1c7"
   ]
  },
  "random7": {
@@ -816,9 +831,7 @@
    "578fd8f4e70b79ee",
    "8d26848327158273",
    "df4af1c4a63e8937",
-   "1aa3ad90c1d61b2d",
-   "52672013df59958d",
-   "5882f1478ad79d63"
+   "1aa3ad90c1d61b2d"
   ]
  },
  "random8": {
@@ -889,9 +902,7 @@
    "c854929ed33beb1b",
    "127f1128d6b4ff0f",
    "2a9e9b788efc502a",
-   "7f812fe16ff57f62",
-   "3761a25dff7f2919",
-   "dcf901c4fa4e9cfb"
+   "7f812fe16ff57f62"
   ]
  },
  "random11": {
@@ -1034,11 +1045,7 @@
    "9315e5f740e875a0",
    "cecdab37043e27fe",
    "ff41cc25ad929214",
-   "b8cadfd54223891f",
-   "ed23114e5220adaa",
-   "47da792b3365e9f4",
-   "5f96e28736791829",
-   "90347459e8a358af"
+   "b8cadfd54223891f"
   ]
  },
  "random16": {
@@ -1206,11 +1213,7 @@
    "5b0d4e9ac8546898",
    "c08e9c362a46c27e",
    "a147fd52a3521d77",
-   "3d83aee78bb27b1b",
-   "94847b1e72b15a5e",
-   "e9702bc12da966d3",
-   "2ebca797942edb4f",
-   "a658efd0f1835fbc"
+   "3d83aee78bb27b1b"
   ]
  },
  "random22": {
@@ -1241,9 +1244,7 @@
    "91d88c5e62520ce8",
    "7c39ec3f5e5b9d8d",
    "f6262a9cbdbc5494",
-   "53928a628c5ae57e",
-   "bfed1567b5b21640",
-   "2c3d5730dd7a32d2"
+   "53928a628c5ae57e"
   ]
  },
  "random23": {
@@ -1292,9 +1293,7 @@
    "6d57821484a6ae9e",
    "4ff3a47a7ba65b79",
    "9aa9e3a20cb342be",
-   "41afd235917615ff",
-   "6c22c80b13c41da3",
-   "0203258577680934"
+   "41afd235917615ff"
   ]
  },
  "random25": {
@@ -1406,11 +1405,7 @@
    "cc6c8142d745c9d3",
    "6cf169e0a2515cc1",
    "94342795be9ed4df",
-   "6bb86ec63ab1b630",
-   "5f0c23b9ea449514",
-   "0c77ea73c3a0093c",
-   "cc139e8c19e6403d",
-   "d299580d7d89ba4a"
+   "6bb86ec63ab1b630"
   ]
  },
  "random29": {
@@ -1653,9 +1648,7 @@
    "8a8463b26ab3c95d",
    "b43c15e0e48000f2",
    "9ee75e7664ae4b50",
-   "cb6f15544a6fe7ca",
-   "3040d7e52957f763",
-   "8e58f4415593cc93"
+   "cb6f15544a6fe7ca"
   ]
  },
  "random37": {
@@ -1871,11 +1864,7 @@
    "f2967f0457c52939",
    "782ee3205a3a010b",
    "45b853b283bebb13",
-   "cf4ba335408a9ec6",
-   "e6141cc995a7c531",
-   "f439dc8961ae0a26",
-   "df7ec5c9e112eaa6",
-   "dc7e837dff4d8ff5"
+   "cf4ba335408a9ec6"
   ]
  },
  "random45": {
@@ -1955,11 +1944,7 @@
    "0d19bdac7bd713d1",
    "42ef3dbc3e87040f",
    "0bc48fbae74cb1db",
-   "487daaf34ab4f1e8",
-   "3db283c1f98cd356",
-   "60ccd01648a676a7",
-   "9d0c8c2bf862332f",
-   "aaf1914dbaa16f21"
+   "487daaf34ab4f1e8"
   ]
  },
  "random48": {
@@ -2166,11 +2151,7 @@
    "8f0f5ebba8b10920",
    "43a04b9f86c54be0",
    "0c9706cafa918e68",
-   "3850d579da232c42",
-   "3148d682f9409cbd",
-   "f1d4b4fc34c54b74",
-   "80ed2f248a90c536",
-   "fbe28381d297cf4c"
+   "3850d579da232c42"
   ]
  },
  "random55": {
@@ -2284,11 +2265,7 @@
    "a5c6ce8a59123cb2",
    "096af2c472543afc",
    "f4f4fc93ef8e3eb2",
-   "c8ff04ba6913a30b",
-   "1897d1e3464e0f5e",
-   "7132af12439e8f80",
-   "9459f46fd49db699",
-   "ae02e9a308ff4209"
+   "c8ff04ba6913a30b"
   ]
  },
  "random59": {

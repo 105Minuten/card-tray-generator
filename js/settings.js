@@ -106,7 +106,8 @@ export const LID_STYLES = ['sleeve', 'clip'];
 /**
  * Settings that are not sliders, with their defaults.
  * land: cards lie sideways; both: links on both sides; edge: edge plate at the back of each layer;
- * edgeSm/edgeWm: edge scoop depth/width match the floor scoop; lid, lidStyle (one of LID_STYLES), lidFlex.
+ * edgeSm/edgeWm: edge scoop depth/width match the floor scoop; lid, lidStyle (one of LID_STYLES),
+ * lidFlex: click nubs on the lid (sleeve: on a spring tongue; clip-on: in the free holes), off = friction fit.
  */
 export const FLAGS = {
   land: false,
@@ -116,7 +117,7 @@ export const FLAGS = {
   edgeWm: true,
   lid: true,
   lidStyle: 'sleeve',
-  lidFlex: false, // click lock on the sleeve lid: off by default until it is reliable (issue #2)
+  lidFlex: false, // click nubs on the lid (both styles): off by default, they are too stiff so far
 };
 
 /** A fresh settings object with every default. */

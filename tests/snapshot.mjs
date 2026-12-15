@@ -47,6 +47,7 @@ const cases = {
   noBoth: { both: false },
   noLid: { lid: false },
   flex: { lidFlex: true },
+  clipNubs: { lidStyle: 'clip', lidFlex: true },
   wideScoop: { scoopW: 200, scoop: 45 },
   round0: { round: 0 },
   sharp: { endRf: 0, endRb: 0, divR: 0 },

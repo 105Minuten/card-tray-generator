@@ -114,7 +114,9 @@ function readme(p, cur) {
   } else if (lid) {
     lidNote =
       'Print 1 x lid.stl (top plate down). Fold the tray and slide the lid on from the top front, parallel to the ' +
-      'links, until the nubs click into the free holes (bottom front and top back).';
+      (lid.data.nubs.length
+        ? 'links, until the nubs click into the free holes (bottom front and top back).'
+        : 'links; it holds by friction.');
   }
   const lines = [
     `Card sort tray: ${g.N} layers x ${p.n} pockets`,

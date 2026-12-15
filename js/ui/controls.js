@@ -31,7 +31,7 @@ const EXTRAS = {
     '<option value="sleeve">Sleeve: front, top with finger notch, bottom over the scoops; slides on from the front</option>' +
     '<option value="clip">Clip-on: front and top, slides on along the links</option>' +
     '</select>' +
-    checkbox('lidFlex', 'Click lock (sleeve, experimental): nub on a spring tongue; off = friction fit'),
+    checkbox('lidFlex', 'Click nubs (experimental, still stiff): the lid snaps into the free pin holes; off = friction fit'),
 };
 
 const NOTE =

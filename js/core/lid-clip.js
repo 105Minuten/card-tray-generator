@@ -8,12 +8,13 @@ import { area2, inPoly, segDist, thin } from './polygon.js';
 
 /**
  * Plates, side panel, nub positions and slide-on path of the clip-on lid.
- * nubs: the free holes that the side panel covers (a nub snaps into each); nubsLeftOut: how many
- * free holes the panel misses, so their clip is left out.
+ * nubs: the free holes that the side panel covers (a nub snaps into each), none unless the click
+ * nubs are on (p.lidFlex); nubsLeftOut: how many free holes the panel misses, so their clip is left out.
  */
 export function lidData(p, g) {
   const ld = lidLayout(p, g);
   const panel = sidePanel(p, g, ld);
+  if (!p.lidFlex) return { ...ld, panel, nubs: [], nubsLeftOut: 0 }; // friction fit
   const covered = ld.holes.filter(q => panel.inside(q));
   return { ...ld, panel, nubs: covered, nubsLeftOut: ld.holes.length - covered.length };
 }
