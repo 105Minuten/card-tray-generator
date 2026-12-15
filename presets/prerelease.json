@@ -1,0 +1,11 @@
+{
+  "name": "Prerelease",
+  "description": "Sort a sealed pool by colour: 2 layers of 3 pockets (five colours plus one for the rest), unsleeved standard-size cards, about 48 per pocket.",
+  "settings": {
+    "cardW": 63,
+    "cardL": 88,
+    "cardT": 0.31,
+    "layers": 2,
+    "stack": 15
+  }
+}

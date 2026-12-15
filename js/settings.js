@@ -142,3 +142,26 @@ export function fromSaved(saved) {
   if (!LID_STYLES.includes(p.lidStyle)) p.lidStyle = FLAGS.lidStyle;
   return p;
 }
+
+/**
+ * Problems in the settings of a preset file (presets/*.json): unknown keys, wrong types, numbers
+ * outside their slider range, an unknown lid style. Empty when everything is fine. Presets are
+ * loaded with fromSaved, which would fix these silently; this list is for the tests and the console.
+ */
+export function presetProblems(settings) {
+  if (!settings || typeof settings !== 'object' || Array.isArray(settings)) return ['"settings" must be an object'];
+  const problems = [];
+  for (const [key, v] of Object.entries(settings)) {
+    const d = SLIDERS.find(x => x.id === key);
+    if (d) {
+      if (typeof v !== 'number' || !Number.isFinite(v)) problems.push(`${key}: must be a number`);
+      else if (v < d.min || v > d.max) problems.push(`${key}: ${v} is outside ${d.min}…${d.max}`);
+    } else if (key in FLAGS) {
+      if (typeof v !== typeof FLAGS[key]) problems.push(`${key}: must be ${typeof FLAGS[key]}`);
+      else if (key === 'lidStyle' && !LID_STYLES.includes(v)) problems.push(`lidStyle: one of ${LID_STYLES.join(', ')}`);
+    } else {
+      problems.push(`${key}: unknown setting`);
+    }
+  }
+  return problems;
+}

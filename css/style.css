@@ -221,6 +221,18 @@ select {
   color: var(--ink);
   margin: 4px 0 10px;
 }
+/* preset menu in the header: sized like the buttons next to it */
+select.setup {
+  width: auto;
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+#dlgD:empty {
+  display: none;
+}
 .chk {
   display: flex;
   align-items: center;

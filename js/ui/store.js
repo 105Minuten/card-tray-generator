@@ -19,12 +19,8 @@ export function save() {
   }
 }
 
-/** Puts every setting back to its default and forgets the saved ones. */
-export function resetToDefaults() {
-  Object.assign(p, defaults());
-  try {
-    localStorage.removeItem(KEY);
-  } catch (e) {
-    // storage not available
-  }
+/** Replaces every setting with the defaults plus a preset's settings (made safe by fromSaved) and saves. */
+export function applyPreset(settings) {
+  Object.assign(p, fromSaved(settings));
+  save();
 }

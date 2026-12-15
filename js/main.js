@@ -1,15 +1,17 @@
-// Entry point: wires the settings panel, the 3D view, export and the reset dialog together.
+// Entry point: wires the settings panel, the 3D view, export and the preset menu together.
 //
 // js/settings.js     parameter table and defaults
 // js/core/*          geometry and checks, pure functions (no DOM, no three.js; tested headless)
 // js/meshes.js       three.js geometries for every printed part
-// js/ui/*            page: settings panel, 3D view, fold/lid controls, info box, export
+// js/ui/*            page: settings panel, 3D view, fold/lid controls, info box, export, presets
+// presets/*.json     setup presets for the header menu (listed in presets/index.json)
 import { initControls } from './ui/controls.js';
 import { $, toast } from './ui/dom.js';
 import { bundle, download } from './ui/export.js';
 import { animate, initFoldControls } from './ui/fold-controls.js';
+import { DEFAULT_PRESET, loadPresets } from './ui/presets.js';
 import { showStats } from './ui/status.js';
-import { p, resetToDefaults, save } from './ui/store.js';
+import { applyPreset, p } from './ui/store.js';
 import { rebuild, startRendering, view } from './ui/viewer.js';
 
 function update() {
@@ -39,15 +41,36 @@ $('exp').addEventListener('click', () => {
   toast(ok ? 'Download started' : 'Download not available here');
 });
 
-// reset to defaults, after an in-page confirmation (no confirm(), so it works in sandboxed iframes)
+// presets: picking one in the header menu asks first, in an in-page dialog (no confirm(), so it
+// works in sandboxed iframes); Default is built in, the others come from presets/*.json
+const setup = $('setup');
 const dialog = $('dlg');
+let presets = [DEFAULT_PRESET];
+let chosen = null;
 const closeDialog = () => {
   dialog.hidden = true;
-  $('reset').focus();
+  chosen = null;
+  setup.value = ''; // back to "Load preset…", so the same preset can be picked again
+  setup.focus();
 };
-$('reset').addEventListener('click', () => {
+setup.addEventListener('change', () => {
+  chosen = presets.find(x => x.id === setup.value);
+  if (!chosen) return;
+  $('dlgT').textContent = `Load preset "${chosen.name}"?`;
+  $('dlgD').textContent = chosen.description;
   dialog.hidden = false;
   $('dlgNo').focus();
+});
+loadPresets().then(list => {
+  presets = list;
+  setup.replaceChildren(
+    new Option('Load preset…', ''),
+    ...list.map(x => {
+      const option = new Option(x.name, x.id);
+      option.title = x.description;
+      return option;
+    }),
+  );
 });
 $('dlgNo').addEventListener('click', closeDialog);
 dialog.addEventListener('click', e => {
@@ -62,13 +85,14 @@ dialog.addEventListener('keydown', e => {
   }
 });
 $('dlgYes').addEventListener('click', () => {
-  resetToDefaults();
-  save(); // as before: the defaults are stored again right away
+  if (!chosen) return closeDialog();
+  const name = chosen.name;
+  applyPreset(chosen.settings);
   controls.syncAll();
   view.needsFit = true;
   scheduleUpdate();
   closeDialog();
-  toast('Settings reset to defaults');
+  toast(`Preset "${name}" loaded`);
 });
 
 update();

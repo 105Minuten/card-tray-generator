@@ -24,7 +24,10 @@
     <header>
       <h1>Card sort tray generator</h1>
       <p>Folding stair tray with parallelogram links. Every layer prints as the same part.</p>
-      <button id="reset" type="button">Reset to defaults</button>
+      <select id="setup" class="setup" aria-label="Load a preset (replaces the current settings)">
+        <option value="" selected>Load preset…</option>
+        <option value="default">Default</option>
+      </select>
       <button class="primary" id="exp" type="button">Export STL bundle (.zip)</button>
     </header>
 
@@ -58,11 +61,12 @@
 
     <div id="dlg" class="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlgT">
       <div class="dlgbox">
-        <h2 id="dlgT">Reset all settings?</h2>
-        <p>Every setting goes back to the defaults. Your current settings will be lost unless you exported them.</p>
+        <h2 id="dlgT">Load preset?</h2>
+        <p id="dlgD"></p>
+        <p>Every setting is replaced. Your current settings will be lost unless you exported them.</p>
         <div class="dlgbtn">
           <button type="button" id="dlgNo">Cancel</button>
-          <button type="button" class="primary" id="dlgYes">Reset</button>
+          <button type="button" class="primary" id="dlgYes">Load</button>
         </div>
       </div>
     </div>

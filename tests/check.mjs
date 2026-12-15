@@ -1,14 +1,16 @@
 // Headless geometry checks for the generator (no browser, no three.js needed).
 // Usage: node tests/check.mjs
 // Imports the pure modules from js/core and runs them for a few setups: the defaults must be
-// valid, the sleeve lid parts must be closed (watertight) solids, and saved settings are cleaned up.
+// valid, the sleeve lid parts must be closed (watertight) solids, saved settings are cleaned up,
+// and every preset in presets/ is valid and documented.
 import { check } from '../js/core/check.js';
 import { lidData } from '../js/core/lid-clip.js';
 import { sleeveData } from '../js/core/lid-sleeve.js';
 import { derive } from '../js/core/mechanism.js';
 import { offMask } from '../js/core/polygon.js';
 import { rsolidPos } from '../js/core/solid.js';
-import { defaults, fromSaved } from '../js/settings.js';
+import { readFileSync } from 'node:fs';
+import { defaults, fromSaved, presetProblems } from '../js/settings.js';
 
 /** Simple ear clipping (any simple polygon, no holes); stands in for three.js ShapeUtils. */
 function ear(pts) {
@@ -144,6 +146,42 @@ for (const [key, value] of Object.entries(expectSaved)) {
 if (JSON.stringify(fromSaved(null)) !== JSON.stringify(defaults())) {
   failures++;
   console.log('fromSaved(null) should give the defaults');
+}
+
+// every preset in presets/index.json: readable, only known keys with valid values, and a working tray
+const readJSON = path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8'));
+let presetFiles = [];
+try {
+  presetFiles = readJSON('presets/index.json');
+} catch (e) {
+  failures++;
+  console.log('presets/index.json:', e.message);
+}
+for (const file of presetFiles) {
+  try {
+    const preset = readJSON('presets/' + file);
+    const problems = typeof preset.name === 'string' && preset.name ? [] : ['"name" is missing'];
+    problems.push(...presetProblems(preset.settings));
+    const p = fromSaved(preset.settings);
+    problems.push(...check(p, derive(p)).hard);
+    if (problems.length) {
+      failures++;
+      console.log(`preset ${file}: ${problems.join(' | ')}`);
+    } else {
+      console.log(`preset ${file.padEnd(16)} ok · ${preset.name}`);
+    }
+  } catch (e) {
+    failures++;
+    console.log(`preset ${file}: ${e.message}`);
+  }
+}
+// the settings table in presets/README.md lists every key
+const presetDoc = readFileSync(new URL('../presets/README.md', import.meta.url), 'utf8');
+for (const key of Object.keys(defaults())) {
+  if (!presetDoc.includes('| `' + key + '` |')) {
+    failures++;
+    console.log(`presets/README.md: setting \`${key}\` is missing from the table`);
+  }
 }
 
 if (failures) {
