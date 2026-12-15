@@ -78,7 +78,7 @@ export function check(p, g) {
 export function lidNotes(p, ld) {
   const notes = [];
   if (ld.style === 'sleeve') {
-    if (!ld.nubPossible) {
+    if (p.lidFlex && !ld.nubPossible) {
       notes.push("No click nub: the side triangle cannot reach the bottom layer's front hole past the links, so the lid holds by friction.");
     } else if (p.lidFlex && !ld.flex) {
       notes.push('No room for the flexible clip tongue here, so the lid has no click nub and holds by friction.');

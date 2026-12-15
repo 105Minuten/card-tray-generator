@@ -46,7 +46,7 @@ const cases = {
   land: { land: true },
   noBoth: { both: false },
   noLid: { lid: false },
-  noFlex: { lidFlex: false },
+  flex: { lidFlex: true },
   wideScoop: { scoopW: 200, scoop: 45 },
   round0: { round: 0 },
   sharp: { endRf: 0, endRb: 0, divR: 0 },

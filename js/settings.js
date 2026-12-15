@@ -116,7 +116,7 @@ export const FLAGS = {
   edgeWm: true,
   lid: true,
   lidStyle: 'sleeve',
-  lidFlex: true,
+  lidFlex: false, // click lock on the sleeve lid: off by default until it is reliable (issue #2)
 };
 
 /** A fresh settings object with every default. */

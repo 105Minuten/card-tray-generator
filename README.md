@@ -16,7 +16,7 @@ A browser-based generator for a foldable, stair-shaped card sorting tray, design
 - **Limits:** sliders turn red where the mechanism or the print would fail: link ends off the end plate, links colliding, walls thinner than the minimum wall thickness, corners breaking through.
 - **Cards:** an estimate of cards per pocket and per tray from the card thickness.
 - **Lid** for the folded tray, in two styles:
-  - *Sleeve* (default): front plate, a top plate with finger notches at every inner divider, a bottom strip over the scoop openings, and side panels with a triangle parallel to the links. A flexible spring tongue in the triangle clicks a nub into the bottom layer's free front hole. Slides on from the front.
+  - *Sleeve* (default): front plate, a top plate with finger notches at every inner divider, a bottom strip over the scoop openings, and side panels with a triangle parallel to the links. Slides on from the front and holds by friction. An experimental click lock (off by default) adds a spring tongue in the triangle that clicks a nub into the bottom layer's free front hole.
   - *Clip-on*: front and top plate with side panels cut around the links. It slides on parallel to the links, and nubs click into the free holes.
 - **Viewer:** orbit and zoom, fold animation, lid animation, show/hide the lid, "stand on edges" (tilts the open tray onto its back-bottom edges), reset view, reset all settings to the defaults.
 - **Export:** a zip with `layer.stl`, `link_long.stl`, `link_short.stl`, `lid.stl` and a README with print counts, pin sizes, the assembly order and all parameters.

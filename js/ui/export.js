@@ -108,7 +108,9 @@ function readme(p, cur) {
   if (lid && lid.data.style === 'sleeve') {
     lidNote =
       'Print 1 x lid.stl (front plate down, no supports). Fold the tray, lift it slightly and slide the lid on ' +
-      "from the front until the nub clicks into the bottom layer's free front hole. Pinch it at the finger notch to take it off.";
+      (lid.data.flex
+        ? "from the front until the nub clicks into the bottom layer's free front hole. Pinch it at the finger notch to take it off."
+        : 'from the front; it holds by friction.');
   } else if (lid) {
     lidNote =
       'Print 1 x lid.stl (top plate down). Fold the tray and slide the lid on from the top front, parallel to the ' +
