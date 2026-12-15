@@ -39,7 +39,7 @@ Static site, no build step: `index.html` (markup + import map for three.js 0.160
 
 ## Testing
 - `node tests/check.mjs` imports `js/core` and `js/settings.js` directly (no three.js needed): defaults must be valid, sleeve lid parts watertight, saved settings cleaned up.
-- `node tests/snapshot.mjs` builds every mesh for 83 setups (fixed-seed random ones included) and compares hashes with `tests/snapshot.json`. Needs `npm install` once (three.js 0.160 as a dev dependency, for the tests only; `package.json` is not used by the page). A refactor must keep it passing; after an intended geometry change, check it in the browser, then run with `--update` and commit the new snapshot with the change.
+- `node tests/snapshot.mjs` builds every mesh for 83 setups (fixed-seed random ones included) and compares hashes with `tests/snapshot.json`. A new slider id goes into `LATER` in snapshot.mjs, so the random setups stay the same. Needs `npm install` once (three.js 0.160 as a dev dependency, for the tests only; `package.json` is not used by the page). A refactor must keep it passing; after an intended geometry change, check it in the browser, then run with `--update` and commit the new snapshot with the change.
 - `npm test` runs both.
 - GitHub Actions (`.github/workflows/test.yml`) runs `npm test` on every push and pull request.
 - Node is not on PATH on the maintainer's machine; VS Code's Electron works: `ELECTRON_RUN_AS_NODE=1 "<VS Code>/Code.exe" tests/check.mjs`.

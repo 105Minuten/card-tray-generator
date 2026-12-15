@@ -109,10 +109,10 @@ export function lidGeos(p, g, ld) {
   const masked = R => d => (d > 0 ? offMask(R.pts, R.free, d) : R.pts); // offset only the free edges
   // small domed pegs that snap into the pin holes, on both sides (optional, p.lidFlex). Kept small
   // and well rounded so they snap in gently: 0.4 mm narrower than the hole on each side, reaching
-  // 0.5 mm into it, and sunk up to 1 mm into the panel or tongue they sit on so the dome can be round.
+  // p.nubH into it, and sunk up to 1 mm into the panel or tongue they sit on so the dome can be round.
   const nubs = (list, baseT) => {
     const r = Math.max(0.5, p.pin / 2 - 0.4);
-    const reach = 0.5;
+    const reach = p.nubH;
     const sunk = Math.max(0.2, Math.min(1, baseT - 0.2));
     const len = sunk + gap + reach;
     const rRound = Math.max(0, Math.min(0.8, r - 0.2, len / 2 - 0.05));

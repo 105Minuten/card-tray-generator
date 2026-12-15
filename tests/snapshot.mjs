@@ -48,6 +48,7 @@ const cases = {
   noLid: { lid: false },
   flex: { lidFlex: true },
   clipNubs: { lidStyle: 'clip', lidFlex: true },
+  highNubs: { lidFlex: true, nubH: 1.2 },
   wideScoop: { scoopW: 200, scoop: 45 },
   round0: { round: 0 },
   sharp: { endRf: 0, endRb: 0, divR: 0 },
@@ -59,17 +60,25 @@ const cases = {
   thick: { floor: 5, back: 5, endT: 15, barT: 6, barW: 16, round: 3 },
   thin: { floor: 0.4, back: 0.4, minW: 0.4, wall: 0.4, edgeT: 0.4 },
 };
-// ... plus 60 random ones (fixed seed, so they are the same every run)
-let seed = 12345;
-const random = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+// ... plus 60 random ones (fixed seed, so they are the same every run). Sliders added later draw
+// from a second random stream, so adding one does not reshuffle the existing random setups:
+// append new slider ids to LATER.
+const LATER = ['nubH'];
+const generator = seed => () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
+const random = generator(12345);
+const randomLater = generator(54321);
+const pick = (d, rnd) => +(d.min + Math.round((rnd() * (d.max - d.min)) / d.step) * d.step).toFixed(4);
 const toggles = Object.keys(FLAGS).filter(k => typeof FLAGS[k] === 'boolean');
 for (let i = 0; i < 60; i++) {
   const o = {};
   for (const d of SLIDERS) {
-    if (random() < 0.35) o[d.id] = +(d.min + Math.round((random() * (d.max - d.min)) / d.step) * d.step).toFixed(4);
+    if (!LATER.includes(d.id) && random() < 0.35) o[d.id] = pick(d, random);
   }
   for (const k of toggles) if (random() < 0.2) o[k] = !FLAGS[k];
   if (random() < 0.4) o.lidStyle = 'clip';
+  for (const id of LATER) {
+    if (randomLater() < 0.35) o[id] = pick(SLIDERS.find(d => d.id === id), randomLater);
+  }
   cases['random' + i] = o;
 }
 

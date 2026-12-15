@@ -349,6 +349,35 @@
    "c2694f6e764cb421"
   ]
  },
+ "highNubs": {
+  "check": {
+   "hard": [],
+   "soft": []
+  },
+  "layer": [
+   "0abf4dc2b540afe4",
+   "de1662ebfdccbc74",
+   "73b1236b047cd1ff",
+   "22770930b51c59ef",
+   "03436ad0a5b11949",
+   "2ce4406033387e6c",
+   "e24fdb610661aad9"
+  ],
+  "links": [
+   "d73cfb9cdf4aa500",
+   "0e521786e4815d8a"
+  ],
+  "lid": [
+   "c20ee1ff56a644dd",
+   "63b1f2d2a1f45c72",
+   "423127822d9d2225",
+   "171039984c72248f",
+   "0abc85eb1af33f7f",
+   "0177ebcd738d82ff",
+   "a70fb3ee8bd68710",
+   "a2eefa68bdca9b4d"
+  ]
+ },
  "wideScoop": {
   "check": {
    "hard": [],
@@ -1436,10 +1465,10 @@
    "f2a969f17acf3b42",
    "c07c6f6d4eae987a",
    "e7db91e7a379b2ef",
-   "26526ec3da3d2825",
-   "29f0b3e50aa0c677",
-   "e89ebac5d429cf01",
-   "c4f12bcf896a18ac"
+   "ecc05fcf5cacfea6",
+   "9eacb661c0f3aebb",
+   "6a5e70dbddc48514",
+   "f68642ae9722cf23"
   ]
  },
  "random30": {
@@ -1712,10 +1741,10 @@
    "cb311cebaf73efe4",
    "38d9a61bb8383204",
    "b5f6dcfa4f10c9b4",
-   "edfeb262bb9f9332",
-   "0a504d2e40654812",
-   "47c0bf015950431a",
-   "e79c2890802196dc"
+   "b646aeea8cbfc8af",
+   "d9e7fb95983af838",
+   "37eded766b5ed0bc",
+   "225335c9c85f5177"
   ]
  },
  "random39": {

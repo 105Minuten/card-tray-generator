@@ -71,6 +71,7 @@ export const GROUPS = [
       { id: 'lidT', label: 'Lid plate thickness', min: 0.4, max: 6, step: 0.1, value: 2 },
       { id: 'lidGap', label: 'Lid clearance', min: 0, max: 3, step: 0.05, value: 0.1 },
       { id: 'lidLink', label: 'Lid gap around links', min: 0.3, max: 6, step: 0.1, value: 2 },
+      { id: 'nubH', label: 'Click nub height (into the hole)', min: 0.2, max: 1.5, step: 0.05, value: 0.5, noShade: true },
     ],
   },
   {
