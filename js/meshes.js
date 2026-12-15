@@ -107,14 +107,18 @@ export function lidGeos(p, g, ld) {
   const out = [];
   const put = (geo, x0) => out.push(placed(geo, x0));
   const masked = R => d => (d > 0 ? offMask(R.pts, R.free, d) : R.pts); // offset only the free edges
-  // short rounded pegs that snap into the pin holes, on both sides
-  const nubs = list => {
-    const r = p.pin / 2 - 0.15;
-    const len = gap + 1.1;
-    const rRound = Math.min(0.45, r / 2, len / 2 - 0.05);
+  // small domed pegs that snap into the pin holes, on both sides (optional, p.lidFlex). Kept small
+  // and well rounded so they snap in gently: 0.4 mm narrower than the hole on each side, reaching
+  // 0.5 mm into it, and sunk up to 1 mm into the panel or tongue they sit on so the dome can be round.
+  const nubs = (list, baseT) => {
+    const r = Math.max(0.5, p.pin / 2 - 0.4);
+    const reach = 0.5;
+    const sunk = Math.max(0.2, Math.min(1, baseT - 0.2));
+    const len = sunk + gap + reach;
+    const rRound = Math.max(0, Math.min(0.8, r - 0.2, len / 2 - 0.05));
     for (const [y, z] of list) {
-      for (const x0 of [-p.endT - gap - 0.3, g.W + p.endT - 0.8]) {
-        put(rsolid(d => circ(y, z, r - d, 20, 1), [], len, rRound), x0);
+      for (const x0 of [-p.endT - gap - sunk, g.W + p.endT - reach]) {
+        put(rsolid(d => circ(y, z, r - d, 24, 1), [], len, rRound), x0);
       }
     }
   };
@@ -132,7 +136,7 @@ export function lidGeos(p, g, ld) {
       const tongue = d => (d > 0 ? offPoly(ld.flex.tongue, d) : ld.flex.tongue);
       for (const x0 of [-p.endT - gap - tT, g.W + p.endT + gap]) put(rsolid(tongue, [], tT, rCap(p.round, tT)), x0);
     }
-    nubs(ld.nubs);
+    nubs(ld.nubs, ld.flex ? ld.flex.tT : sideT);
   } else {
     for (const [y0, z0, y1, z1, radii] of ld.plates) {
       put(rsolid(d => rrRing(y0, z0, y1, z1, radii, d, 6), [], width, rCap(p.round, t)), xL);
@@ -140,7 +144,7 @@ export function lidGeos(p, g, ld) {
     for (const { outer, holes } of ld.panel.parts) {
       for (const x0 of sides) put(rsolid(() => outer, holes, sideT, 0), x0);
     }
-    nubs(ld.nubs); // only the free holes that the side panel covers
+    nubs(ld.nubs, sideT); // only the free holes that the side panel covers
   }
   return out;
 }

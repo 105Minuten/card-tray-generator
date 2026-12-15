@@ -117,7 +117,7 @@ export const FLAGS = {
   edgeWm: true,
   lid: true,
   lidStyle: 'sleeve',
-  lidFlex: false, // click nubs on the lid (both styles): off by default, they are too stiff so far
+  lidFlex: false, // click nubs on the lid (both styles): off by default until tested in print
 };
 
 /** A fresh settings object with every default. */
