@@ -5,21 +5,18 @@ folder that is named in `index.json`. Picking one asks first, then replaces ever
 
 ## Add a preset
 
-1. Copy `prerelease.json` to a new file, for example `deck-box.json`.
+1. Copy one of the files here to a new file, for example `deck-box.json`.
 2. Change `name` (shown in the menu), `description` (shown before loading) and `settings`.
 3. Add the file name to `index.json`. The menu shows the presets in that order, after *Default*.
 4. Run `npm test`: it checks every preset (see below).
 
 ```json
 {
-  "name": "Prerelease",
-  "description": "Sort a sealed pool by colour: 2 layers of 3 pockets, unsleeved cards.",
+  "name": "Deck box",
+  "description": "One 60-card deck per pocket: 2 layers of 3 pockets, double-sleeved cards.",
   "settings": {
-    "cardW": 63,
-    "cardL": 88,
-    "cardT": 0.31,
     "layers": 2,
-    "stack": 15
+    "stack": 45
   }
 }
 ```
@@ -35,8 +32,9 @@ default (double-sleeved standard cards, 67 × 92 × 0.7 mm). Card size presets f
 | Standard double-sleeved | 67 | 92 | 0.7 |
 | Japanese size | 59 | 86 | 0.31 |
 
-Cards per pocket ≈ `stack` ÷ `cardT`. Keep `n` (pockets per layer) at 3 or below for standard
-cards, or the layer gets wider than most printer beds (about 23 cm at 3 pockets).
+Cards per pocket ≈ `stack` ÷ `cardT`. Mind the printer bed: one layer is as wide as all its pockets
+together, about 23 cm at 3 pockets of standard cards. More pockets need a large bed (the
+*Prerelease* preset, 5 pockets, is about 35 cm wide); say so in the description.
 
 ## Checks
 

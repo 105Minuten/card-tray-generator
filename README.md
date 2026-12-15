@@ -20,7 +20,7 @@ A browser-based generator for a foldable, stair-shaped card sorting tray, design
   - *Clip-on*: front and top plate with side panels cut around the links. It slides on parallel to the links and holds by friction.
   - *Click nubs* (experimental, off by default): small domed nubs that snap into the free pin holes, with adjustable height (how far they reach into the hole); on the sleeve lid the nub sits on a spring tongue in the side triangle.
 - **Viewer:** orbit and zoom, fold animation, lid animation, show/hide the lid, "stand on edges" (tilts the open tray onto its back-bottom edges), reset view.
-- **Presets:** the *Load preset…* menu in the header starts from a complete setup (*Default*, *Prerelease*, …). Presets are small JSON files in [`presets/`](presets/README.md), easy to add without touching the code.
+- **Presets:** the *Load preset…* menu in the header starts from a complete setup (*Default*, *Prerelease*, *Dragon Shield sleeve boxes*, …). Presets are small JSON files in [`presets/`](presets/README.md), easy to add without touching the code.
 - **Export:** a zip with `layer.stl`, `link_long.stl`, `link_short.stl`, `lid.stl` and a README with print counts, pin sizes, the assembly order and all parameters.
 
 Settings are remembered in your browser (localStorage).

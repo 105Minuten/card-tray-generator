@@ -1,11 +1,15 @@
 {
   "name": "Prerelease",
-  "description": "Sort a sealed pool by colour: 2 layers of 3 pockets (five colours plus one for the rest), unsleeved standard-size cards, about 48 per pocket.",
+  "description": "Sort a prerelease pool in perfect-fit sleeves: 4 layers of 5 pockets, 10 mm deep (about 30 cards each). Room for the five colours in three rarity sections each, plus five pockets for tokens, lands, multicolour, colourless and the rest. Needs a large printer bed (about 35 cm).",
   "settings": {
     "cardW": 63,
     "cardL": 88,
     "cardT": 0.31,
-    "layers": 2,
-    "stack": 15
+    "stack": 10,
+    "n": 5,
+    "layers": 4,
+    "endRb": 1,
+    "endRf": 5,
+    "barW": 6
   }
 }
