@@ -165,3 +165,44 @@ export function presetProblems(settings) {
   }
   return problems;
 }
+
+/** The settings of p that differ from the defaults: the "settings" of a preset file. */
+export function presetSettings(p) {
+  const d = defaults();
+  return Object.fromEntries(Object.keys(d).filter(k => p[k] !== d[k]).map(k => [k, p[k]]));
+}
+
+/**
+ * A preset from text a user loads: a preset file ({ name, description, settings }), a plain
+ * settings object, or the README.txt of an exported zip (its "Parameters:" block). Returns
+ * { name, description, settings }; throws an Error with a short reason if nothing fits.
+ */
+export function presetFromText(text) {
+  const asSettings = obj => {
+    if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return null;
+    if (obj.settings && typeof obj.settings === 'object') {
+      return { name: String(obj.name || ''), description: String(obj.description || ''), settings: obj.settings };
+    }
+    const known = Object.keys(obj).filter(k => k in defaults());
+    return known.length ? { name: '', description: '', settings: obj } : null;
+  };
+  let preset = null;
+  try {
+    preset = asSettings(JSON.parse(text));
+  } catch (e) {
+    // not plain JSON: look for the parameter block of an exported README.txt
+    const at = text.indexOf('Parameters:');
+    const start = text.indexOf('{', at);
+    const end = text.lastIndexOf('}');
+    if (at >= 0 && start > at && end > start) {
+      try {
+        preset = asSettings(JSON.parse(text.slice(start, end + 1)));
+        if (preset && !preset.name) preset.name = text.slice(0, text.indexOf('\n')).trim().slice(0, 80); // "Card sort tray: 3 layers x 3 pockets"
+      } catch (e2) {
+        throw new Error('the parameter block in this README is damaged');
+      }
+    }
+  }
+  if (!preset) throw new Error('no tray settings found (expected a preset .json or the README.txt of an export)');
+  return preset;
+}

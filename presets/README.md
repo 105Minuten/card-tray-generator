@@ -5,7 +5,8 @@ folder that is named in `index.json`. Picking one asks first, then replaces ever
 
 ## Add a preset
 
-1. Copy one of the files here to a new file, for example `deck-box.json`.
+1. Copy one of the files here to a new file, for example `deck-box.json`. Or set the tray up in the
+   generator and export it: the download holds a `preset.json` with exactly these settings.
 2. Change `name` (shown in the menu), `description` (shown before loading) and `settings`.
 3. Add the file name to `index.json`. The menu shows the presets in that order, after *Default*.
 4. Run `npm test`: it checks every preset (see below).

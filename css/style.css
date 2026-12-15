@@ -221,9 +221,11 @@ select {
   color: var(--ink);
   margin: 4px 0 10px;
 }
-/* preset menu in the header: sized like the buttons next to it */
+/* preset menu in the header: sized like the buttons next to it, as wide as the chosen entry */
 select.setup {
   width: auto;
+  field-sizing: content;
+  max-width: 15em;
   margin: 0;
   font-weight: 600;
   font-size: 15px;

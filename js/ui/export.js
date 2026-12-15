@@ -2,6 +2,7 @@
 // built in the page and downloaded with a plain <a download> (works in sandboxed iframes too).
 import * as THREE from 'three';
 import { fmt1, partCounts } from '../core/mechanism.js';
+import { presetSettings } from '../settings.js';
 
 /** Binary STL of a list of { geo, m } (m: optional Matrix4 applied first). */
 export function stl(list) {
@@ -135,12 +136,27 @@ function readme(p, cur) {
     '',
     `Pocket ${fmt1(g.pw)} x ${fmt1(g.pd)} x ${p.stack} mm, link ${fmt1(g.L)} mm centre to centre, hole spacing ${fmt1(g.s)} mm.`,
     'Each STL holds overlapping solids; slicers merge them automatically.',
+    'To change this tray later: in the generator, Load preset... > From file..., then pick preset.json or this README.txt.',
     '',
     'Parameters:',
     JSON.stringify(p, null, 1),
   ];
   // drop empty lines that follow another empty line
   return lines.filter((x, i, all) => x !== '' || all[i - 1] !== '').join('\n');
+}
+
+/**
+ * These settings as a preset file: load it again with "Load preset… → From file…", or add it to
+ * the presets/ folder. Only the settings that differ from the defaults, like the files there.
+ */
+function presetJSON(p, cur) {
+  const { g } = cur;
+  const preset = {
+    name: `Card tray ${g.N} x ${p.n}`,
+    description: `${g.N} layers of ${p.n} pockets, ${fmt1(g.pw)} x ${fmt1(g.pd)} x ${p.stack} mm each.`,
+    settings: presetSettings(p),
+  };
+  return JSON.stringify(preset, null, 2) + '\n';
 }
 
 /** The zip with every part to print, for settings p and the model just built (cur = view.current). */
@@ -158,6 +174,7 @@ export function bundle(p, cur) {
     files.push({ name: 'lid.stl', data: stl(lid.geos.map(geo => ({ geo, m: M }))) });
   }
   files.push({ name: 'README.txt', data: new TextEncoder().encode(readme(p, cur)) });
+  files.push({ name: 'preset.json', data: new TextEncoder().encode(presetJSON(p, cur)) });
   return zip(files);
 }
 

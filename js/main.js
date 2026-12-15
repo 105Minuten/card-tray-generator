@@ -5,6 +5,7 @@
 // js/meshes.js       three.js geometries for every printed part
 // js/ui/*            page: settings panel, 3D view, fold/lid controls, info box, export, presets
 // presets/*.json     setup presets for the header menu (listed in presets/index.json)
+import { presetFromText } from './settings.js';
 import { initControls } from './ui/controls.js';
 import { $, toast } from './ui/dom.js';
 import { bundle, download } from './ui/export.js';
@@ -46,6 +47,7 @@ $('exp').addEventListener('click', () => {
 const setup = $('setup');
 const dialog = $('dlg');
 let presets = [DEFAULT_PRESET];
+const FROM_FILE = '#file'; // menu value of "From file…"
 let chosen = null;
 const closeDialog = () => {
   dialog.hidden = true;
@@ -53,13 +55,33 @@ const closeDialog = () => {
   setup.value = ''; // back to "Load preset…", so the same preset can be picked again
   setup.focus();
 };
-setup.addEventListener('change', () => {
-  chosen = presets.find(x => x.id === setup.value);
-  if (!chosen) return;
-  $('dlgT').textContent = `Load preset "${chosen.name}"?`;
-  $('dlgD').textContent = chosen.description;
+const askToLoad = preset => {
+  chosen = preset;
+  $('dlgT').textContent = `Load preset "${preset.name}"?`;
+  $('dlgD').textContent = preset.description;
   dialog.hidden = false;
   $('dlgNo').focus();
+};
+setup.addEventListener('change', () => {
+  if (setup.value === FROM_FILE) {
+    setup.value = '';
+    $('presetFile').click();
+    return;
+  }
+  const preset = presets.find(x => x.id === setup.value);
+  if (preset) askToLoad(preset);
+});
+// a preset.json or the README.txt from an earlier export
+$('presetFile').addEventListener('change', async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const preset = presetFromText(await file.text());
+    askToLoad({ ...preset, name: preset.name || file.name });
+  } catch (err) {
+    toast(`Could not load ${file.name}: ${err.message}`);
+  }
+  e.target.value = ''; // after reading: so the same file can be picked again
 });
 loadPresets().then(list => {
   presets = list;
@@ -70,6 +92,7 @@ loadPresets().then(list => {
       option.title = x.description;
       return option;
     }),
+    Object.assign(new Option('From file…', FROM_FILE), { title: 'A preset.json or the README.txt from an earlier download' }),
   );
 });
 $('dlgNo').addEventListener('click', closeDialog);

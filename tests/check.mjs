@@ -10,7 +10,7 @@ import { derive } from '../js/core/mechanism.js';
 import { offMask } from '../js/core/polygon.js';
 import { rsolidPos } from '../js/core/solid.js';
 import { readFileSync } from 'node:fs';
-import { defaults, fromSaved, presetProblems } from '../js/settings.js';
+import { defaults, fromSaved, presetFromText, presetProblems, presetSettings } from '../js/settings.js';
 
 /** Simple ear clipping (any simple polygon, no holes); stands in for three.js ShapeUtils. */
 function ear(pts) {
@@ -146,6 +146,40 @@ for (const [key, value] of Object.entries(expectSaved)) {
 if (JSON.stringify(fromSaved(null)) !== JSON.stringify(defaults())) {
   failures++;
   console.log('fromSaved(null) should give the defaults');
+}
+
+// loading a preset from a file: a preset.json, a plain settings object, or an exported README.txt
+{
+  const tray = { ...defaults(), n: 5, layers: 4, stack: 10, lidFlex: true };
+  const expectFrom = (label, text, ok) => {
+    try {
+      const preset = presetFromText(text);
+      const p = fromSaved(preset.settings);
+      if (!ok(p, preset)) throw new Error('wrong settings ' + JSON.stringify(presetSettings(p)));
+    } catch (e) {
+      failures++;
+      console.log(`presetFromText (${label}): ${e.message}`);
+    }
+  };
+  const same = p => JSON.stringify(p) === JSON.stringify(tray);
+  const presetFile = JSON.stringify({ name: 'Mine', description: 'x', settings: presetSettings(tray) });
+  expectFrom('preset.json', presetFile, (p, preset) => same(p) && preset.name === 'Mine');
+  expectFrom('settings object', JSON.stringify(tray), same);
+  const readmeTxt = `Card sort tray: 4 layers x 5 pockets\n\nPrint 4 x layer.stl\n\nParameters:\n${JSON.stringify({ ...tray, lidArm: 3 }, null, 1)}`;
+  expectFrom('README.txt', readmeTxt, (p, preset) => same(p) && preset.name === 'Card sort tray: 4 layers x 5 pockets');
+  for (const bad of ['', 'hello', '{"foo": 1}', 'Parameters:\n{ broken']) {
+    try {
+      presetFromText(bad);
+      failures++;
+      console.log(`presetFromText should reject ${JSON.stringify(bad)}`);
+    } catch (e) {
+      // expected
+    }
+  }
+  if (Object.keys(presetSettings(defaults())).length) {
+    failures++;
+    console.log('presetSettings(defaults()) should be empty');
+  }
 }
 
 // every preset in presets/index.json: readable, only known keys with valid values, and a working tray

@@ -28,6 +28,7 @@
         <option value="" selected>Load preset…</option>
         <option value="default">Default</option>
       </select>
+      <input type="file" id="presetFile" accept=".json,.txt,application/json,text/plain" hidden />
       <button class="primary" id="exp" type="button">Export STL bundle (.zip)</button>
     </header>
 
@@ -72,15 +73,24 @@
     </div>
 
     <script>
-      // if the viewer has not started after 15 s, the scripts most likely could not load
-      setTimeout(() => {
+      // if the viewer has not started, say why: a script error (often old cached files mixed with
+      // new ones after an update) right away, otherwise after 15 s the scripts could not load
+      const startFailed = text => {
         const loading = document.getElementById('loading');
-        if (loading && !window.__trayOK) {
-          loading.textContent =
-            location.protocol === 'file:'
-              ? 'The page has to be served over http (GitHub Pages, or a local server), not opened as a file.'
-              : 'The 3D library could not load. Check your connection and reload.';
-        }
+        if (loading && !window.__trayOK) loading.textContent = text;
+      };
+      const onStartError = e => {
+        const msg = e.message || (e.reason && e.reason.message) || String(e.reason || '');
+        startFailed(`The page failed to start (${msg}). Reload with Ctrl+F5 (Cmd+Shift+R on a Mac) to get the current version of every file.`);
+      };
+      window.addEventListener('error', onStartError);
+      window.addEventListener('unhandledrejection', onStartError);
+      setTimeout(() => {
+        startFailed(
+          location.protocol === 'file:'
+            ? 'The page has to be served over http (GitHub Pages, or a local server), not opened as a file.'
+            : 'The 3D library could not load. Check your connection and reload (Ctrl+F5).',
+        );
       }, 15000);
     </script>
     <script type="module" src="js/main.js"></script>
